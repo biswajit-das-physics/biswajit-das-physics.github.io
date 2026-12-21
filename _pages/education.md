@@ -1,8 +1,8 @@
 ---
 layout: page
 permalink: /education/
-title: Education & Academics
-description: My academic journey, educational background, and achievements.
+title: education & Academics
+description: 
 nav: true
 nav_order: 1
 ---
@@ -98,7 +98,7 @@ nav_order: 1
 }
 </style>
 
-#<h2></h2>
+<h2>education & Academics</h2>
 
 <!-- PhD -->
 
