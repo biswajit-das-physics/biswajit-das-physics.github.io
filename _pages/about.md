@@ -14,9 +14,7 @@ profile:
   more_info: >
     <div style="text-align: center;">
       <p>185 Berry St., Lobby 6,<br>
-      San Francisco, California 94107, USA</p>
-      
-      <p>&amp;</p>
+      San Francisco, California 94107, USA; </p>
       
       <p>1 Cyclotron Rd, Berkeley,<br>
       California 94720, USA</p>
