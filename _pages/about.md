@@ -9,11 +9,19 @@ profile:
   image: Biswajit_Das_photo.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>University of California, San Francisco</p>
-    <p>185 Berry St., Lobby 6, California 94107, USA</p>
-    <p>                   &</p>
-    <p>Lawrence Berkeley National Laboratory</p>
-    <p>1 Cyclotron Rd, Berkeley, California 94720, USA</p>
+    <div style="text-align: center;">
+      <p>University of California,<br>
+      San Francisco<br>
+      185 Berry St., Lobby 6,<br>
+      California 94107, USA</p>
+
+      <p>&amp;</p>
+
+      <p>Lawrence Berkeley National<br>
+      Laboratory<br>
+      1 Cyclotron Rd, Berkeley,<br>
+      California 94720, USA</p>
+    </div>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
