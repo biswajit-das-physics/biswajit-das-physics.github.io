@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: <a href='https://www.ucsf.edu/'>Postdoctoral Researcher</a>. San Francisco, California 94107, USA
 
 profile:
   align: right
