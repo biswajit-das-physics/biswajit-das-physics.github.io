@@ -6,12 +6,14 @@ subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: Biswajit_Das_photo.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>University of California, San Francisco</p>
+    <p>185 Berry St., Lobby 6, California 94107, USA</p>
+    <p>&</p>
+    <p>Lawrence Berkeley National Laboratory</p>
+    <p>1 Cyclotron Rd, Berkeley, California 94720, USA</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
