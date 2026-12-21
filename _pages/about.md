@@ -2,7 +2,10 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.ucsf.edu/'>Postdoctoral Researcher</a>. San Francisco, California 94107, USA
+subtitle: >
+  Postdoctoral Researcher |
+  <a href="https://www.ucsf.edu/">University of California, San Francisco, California, San Francisco, USA</a> |
+  <a href="https://www.lbl.gov/">Lawrence Berkeley National Laboratory, Berkeley, California, San Francisco, USA</a>
 
 profile:
   align: right
