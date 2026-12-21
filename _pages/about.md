@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>University of California, San Francisco</p>
     <p>185 Berry St., Lobby 6, California 94107, USA</p>
-    <p>&</p>
+    <p>                   &</p>
     <p>Lawrence Berkeley National Laboratory</p>
     <p>1 Cyclotron Rd, Berkeley, California 94720, USA</p>
 
