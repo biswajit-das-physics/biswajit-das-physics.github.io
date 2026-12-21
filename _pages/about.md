@@ -3,8 +3,8 @@ layout: about
 title: about
 permalink: /
 subtitle: >
-  Postdoctoral Researcher |
-  <a href="https://www.ucsf.edu/">University of California, San Francisco, California, USA</a> |
+  Postdoctoral Researcher @
+  <a href="https://www.ucsf.edu/">University of California, San Francisco, California, USA</a> &
   <a href="https://www.lbl.gov/">Lawrence Berkeley National Laboratory, Berkeley, California, USA</a>
 
 profile:
