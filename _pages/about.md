@@ -13,16 +13,12 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <div style="text-align: center;">
-      <p>University of California,<br>
-      San Francisco<br>
-      185 Berry St., Lobby 6,<br>
-      California 94107, USA</p>
+      <p>UCSF, 185 Berry St., Lobby 6,<br>
+      San Francisco, California 94107, USA</p>
 
       <p>&amp;</p>
 
-      <p>Lawrence Berkeley National<br>
-      Laboratory<br>
-      1 Cyclotron Rd, Berkeley,<br>
+      <p>LBNL, 1 Cyclotron Rd, Berkeley,<br>
       California 94720, USA</p>
     </div>
 
