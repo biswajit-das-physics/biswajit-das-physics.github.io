@@ -1,0 +1,21 @@
+{% if entry.type == 'article' %}
+  {% capture entrytype %}
+    <em>{{ entry.journal }}</em> {{ entry.year }}{% if entry.volume %}; {{ entry.volume }}{% endif %}{% if entry.number %}({{ entry.number }}){% endif %}{% if entry.pages %}:{{ entry.pages | replace: '--', '-' }}{% endif %}.
+
+    {% if entry.impact_factor and entry.impact_factor != blank %}
+      <span style="display: inline-block;
+                   border: 1px solid #005A9C;
+                   color: #005A9C;
+                   border-radius: 4px;
+                   padding: 1px 7px;
+                   margin-left: 6px;
+                   font-size: 0.85em;
+                   font-weight: 600;">
+        I.F. = {{ entry.impact_factor }}
+      </span>
+    {% endif %}
+  {% endcapture %}
+
+  {% assign entrymonth = '' %}
+  {% assign entryyear = '' %}
+{% endif %}
