@@ -1,6 +1,6 @@
 {% if entry.type == 'article' %}
   {% capture entrytype %}
-    <em>{{ entry.journal }}</em> {{ entry.year }}{% if entry.volume %}; {{ entry.volume }}{% endif %}{% if entry.number %}({{ entry.number }}){% endif %}{% if entry.pages %}:{{ entry.pages | replace: '--', '-' }}{% endif %}.
+    <em>{{ entry.journal }}</em> {{ entry.year }}{% if entry.volume %}; <strong>{{ entry.volume }}</strong>{% endif %}{% if entry.number %}({{ entry.number }}){% endif %}{% if entry.pages %}:{{ entry.pages | replace: '--', '-' }}{% endif %}.
 
     {% if entry.impact_factor and entry.impact_factor != blank %}
       <span style="display: inline-block;
