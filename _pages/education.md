@@ -97,7 +97,7 @@ nav_order: 1
 }
 </style>
 
-<h2>education & Academics</h2>
+<h2>Education & Academics</h2>
 
 <!-- PhD -->
 
