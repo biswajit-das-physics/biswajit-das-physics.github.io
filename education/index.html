@@ -5,95 +5,106 @@
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://biswajit-das-physics.github.io/education/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
   </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Biswajit</span> Das </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">about </a> </li> <li class="nav-item active"> <a class="nav-link" href="/education/">education <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">teaching </a> </li> <li class="nav-item "> <a class="nav-link" href="/people/">people </a> </li> <li class="nav-item dropdown "> <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-nav-dropdown-toggle="true" aria-haspopup="true" aria-expanded="false">submenus </a> <div class="dropdown-menu dropdown-menu-right" aria-labelledby="navbarDropdown"> <a class="dropdown-item " href="/books/">bookshelf</a> <div class="dropdown-divider"></div> <a class="dropdown-item " href="/blog/">blog</a> </div> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <style>
-.academic-entry {
-  display: flex;
-  gap: 20px;
-  padding: 22px 0;
-  border-bottom: 1px solid var(--global-divider-color);
+.edu-page {
+  padding-top: 20px;
 }
 
-.academic-icon {
-  flex-shrink: 0;
-  width: 45px;
-  height: 45px;
+.edu-section-title {
+  font-size: 1.65rem;
+  font-weight: 500;
+  color: #005A9C;
+  border-bottom: 2px solid #005A9C;
+  padding-bottom: 8px;
+  margin-top: 35px;
+  margin-bottom: 25px;
+}
+
+.edu-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 20px 0 25px;
+  border-bottom: 1px solid var(--global-divider-color, #e0e0e0);
+}
+
+.edu-icon {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
   border-radius: 50%;
-  background: rgba(0, 86, 179, 0.08);
-  color: var(--global-theme-color);
+  background-color: #eaf1f8;
+  color: #005A9C;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 20px;
+  font-size: 23px;
 }
 
-.academic-content {
+.edu-content {
   flex: 1;
   min-width: 0;
 }
 
-.academic-content h4 {
-  font-size: 1.15rem;
-  font-weight: 600;
-  margin-bottom: 6px;
-}
-
-.academic-date {
-  font-size: 0.9rem;
-  color: var(--global-text-color-light);
-  margin-bottom: 6px;
-}
-
-.academic-institute {
-  font-size: 1rem;
-  font-weight: 500;
-  margin-bottom: 10px;
-}
-
-.academic-details {
+.edu-date {
+  color: #808080;
   font-size: 0.95rem;
+  margin-bottom: 6px;
+}
+
+.edu-degree {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.edu-institute {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.edu-page a {
+  color: #005A9C !important;
+  text-decoration: none;
+}
+
+.edu-page a:hover {
+  color: #003366 !important;
+  text-decoration: underline;
+}
+
+.edu-location {
+  font-size: 0.95rem;
+  color: var(--global-text-color-light, #666666);
+  margin-bottom: 12px;
+}
+
+.edu-details {
+  font-size: 1rem;
   line-height: 1.7;
 }
 
-.academic-timeline {
-  border-left: 2px solid var(--global-theme-color);
-  padding-left: 25px;
-  margin: 25px 0 25px 8px;
+.edu-details p {
+  margin: 3px 0;
 }
 
-.timeline-item {
-  position: relative;
-  padding-bottom: 25px;
-}
+@media (max-width: 576px) {
+  .edu-item {
+    gap: 12px;
+  }
 
-.timeline-item::before {
-  content: "";
-  position: absolute;
-  left: -32px;
-  top: 6px;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: var(--global-theme-color);
-}
+  .edu-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    font-size: 18px;
+  }
 
-.timeline-year {
-  color: var(--global-theme-color);
-  font-weight: 600;
-  font-size: 0.95rem;
-  margin-bottom: 5px;
+  .edu-degree {
+    font-size: 1.1rem;
+  }
 }
-
-.timeline-item h4 {
-  font-size: 1.05rem;
-  font-weight: 600;
-  margin-bottom: 5px;
-}
-
-.timeline-item p {
-  font-size: 0.95rem;
-  line-height: 1.6;
-  margin-bottom: 0;
-}
-</style> <h2>Education &amp; Academics</h2> <div class="academic-entry"> <div class="academic-icon"> <i class="fa-solid fa-graduation-cap"></i> </div> <div class="academic-content"> <div class="academic-date"> Month 20XX – Month 20XX </div> <h4>Doctor of Philosophy (Ph.D.) in Physics</h4> <div class="academic-institute"> <a href="https://example.com" target="_blank" rel="noopener noreferrer"> University / Institute Name </a> </div> <div class="academic-details"> <strong>Department:</strong> Department of Physics<br> <strong>Thesis:</strong> Title of doctoral thesis<br> <strong>Supervisor:</strong> Professor's Name<br> <strong>Research Area:</strong> Your research specialization<br> <strong>Location:</strong> City, Country </div> </div> </div> <div class="academic-entry"> <div class="academic-icon"> <i class="fa-solid fa-graduation-cap"></i> </div> <div class="academic-content"> <div class="academic-date"> Month 20XX – Month 20XX </div> <h4>Master of Science (M.Sc.) in Physics</h4> <div class="academic-institute"> <a href="https://example.com" target="_blank" rel="noopener noreferrer"> University / Institute Name </a> </div> <div class="academic-details"> <strong>Department:</strong> Department of Physics<br> <strong>Specialization:</strong> Your specialization<br> <strong>Academic Rank:</strong> Your university rank<br> <strong>Location:</strong> City, Country </div> </div> </div> <div class="academic-entry"> <div class="academic-icon"> <i class="fa-solid fa-graduation-cap"></i> </div> <div class="academic-content"> <div class="academic-date"> Month 20XX – Month 20XX </div> <h4>Bachelor of Science (B.Sc.) in Physics</h4> <div class="academic-institute"> <a href="https://example.com" target="_blank" rel="noopener noreferrer"> University / College Name </a> </div> <div class="academic-details"> <strong>Major:</strong> Physics<br> <strong>Academic Rank:</strong> Your university rank<br> <strong>Location:</strong> City, Country </div> </div> </div> <p><br></p> <h2>Academic Milestones &amp; Achievements</h2> <div class="academic-timeline"> <div class="timeline-item"> <div class="timeline-year">20XX</div> <h4>Doctoral Degree Awarded</h4> <p> Completed Ph.D. in Physics at University Name. </p> </div> <div class="timeline-item"> <div class="timeline-year">20XX</div> <h4>Research Fellowship</h4> <p> Awarded a research fellowship by Institution Name. </p> </div> <div class="timeline-item"> <div class="timeline-year">20XX</div> <h4>University Rank – M.Sc.</h4> <p> Secured Rank X in the M.Sc. Physics examination at University Name. </p> </div> <div class="timeline-item"> <div class="timeline-year">20XX</div> <h4>Academic Award</h4> <p> Received Award Name in recognition of academic excellence. </p> </div> <div class="timeline-item"> <div class="timeline-year">20XX</div> <h4>University Rank – B.Sc.</h4> <p> Secured Rank X in the B.Sc. Physics examination at University Name. </p> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Biswajit Das. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+</style> <div class="edu-page"> <h1>Experience and Education</h1> <h2 class="edu-section-title">Research Experience</h2> <div class="edu-item"> <div class="edu-icon"> <i class="fas fa-briefcase"></i> </div> <div class="edu-content"> <div class="edu-date">Mar 2024 – Present</div> <div class="edu-degree"> Postdoctoral Researcher </div> <div class="edu-institute"> <a href="https://www.ucsf.edu/" target="_blank" rel="noopener noreferrer"> University of California, San Francisco (UCSF) </a> </div> <div class="edu-location"> San Francisco, California 94158, USA </div> <div class="edu-details"> <p> <strong>PI:</strong> <a href="https://profiles.ucsf.edu/youngho.seo" target="_blank" rel="noopener noreferrer"> Prof. Youngho Seo </a> (UC San Francisco, UC Berkeley, &amp; Berkeley National Lab) </p> </div> </div> </div> <div class="edu-item"> <div class="edu-icon"> <i class="fas fa-briefcase"></i> </div> <div class="edu-content"> <div class="edu-date">May 2025 – Present</div> <div class="edu-degree"> Postdoctoral Affiliate </div> <div class="edu-institute"> <a href="https://www.lbl.gov/" target="_blank" rel="noopener noreferrer"> Lawrence Berkeley National Laboratory (LBNL) </a> </div> <div class="edu-location"> Berkeley, California 94720, USA </div> <div class="edu-details"> <p> <strong>PI:</strong> <a href="https://www.javiercaravacaphd.com/about-me" target="_blank" rel="noopener noreferrer"> Dr. Javier Caravaca </a> (Lawrence Berkeley National Lab &amp; UC San Francisco) </p> </div> </div> </div> <div class="edu-item"> <div class="edu-icon"> <i class="fas fa-briefcase"></i> </div> <div class="edu-content"> <div class="edu-date">Jan 2024 – Feb 2024</div> <div class="edu-degree"> Research Associate </div> <div class="edu-institute"> <a href="https://main.tifr.res.in/" target="_blank" rel="noopener noreferrer"> Tata Institute of Fundamental Research (TIFR) </a> </div> <div class="edu-location"> Mumbai 400005, India </div> <div class="edu-details"> <p> <strong>PI:</strong> <a href="https://www.tifr.res.in/~dnap/discrete-gamma-spectroscopy-of-atomic-nuclei.html" target="_blank" rel="noopener noreferrer"> Prof. Rudrajyoti Palit </a> </p> </div> </div> </div> <h2 class="edu-section-title">Education</h2> <div class="edu-item"> <div class="edu-icon"> <i class="fas fa-graduation-cap"></i> </div> <div class="edu-content"> <div class="edu-date">Aug 2019 – Dec 2023</div> <div class="edu-degree"> Doctor of Philosophy (Ph.D.) in Physics </div> <div class="edu-institute"> <a href="https://main.tifr.res.in/" target="_blank" rel="noopener noreferrer"> Tata Institute of Fundamental Research (TIFR) </a> </div> <div class="edu-location"> Mumbai 400005, India </div> <div class="edu-details"> <p> <strong>Research Topic:</strong> <em>Detector developments for imaging application and gamma-ray spectroscopy</em> </p> <p> <strong>Ph.D. Supervisor:</strong> <a href="https://www.tifr.res.in/~dnap/discrete-gamma-spectroscopy-of-atomic-nuclei.html" target="_blank" rel="noopener noreferrer"> Prof. Rudrajyoti Palit </a> </p> </div> </div> </div> <div class="edu-item"> <div class="edu-icon"> <i class="fas fa-graduation-cap"></i> </div> <div class="edu-content"> <div class="edu-date">Aug 2017 – Jul 2019</div> <div class="edu-degree"> Master of Science (M.Sc.) in Physics </div> <div class="edu-institute"> <a href="https://main.tifr.res.in/" target="_blank" rel="noopener noreferrer"> Tata Institute of Fundamental Research (TIFR) </a> </div> <div class="edu-location"> Mumbai 400005, India </div> <div class="edu-details"> <p><strong>Academic Distinction:</strong> First Class</p> </div> </div> </div> <div class="edu-item"> <div class="edu-icon"> <i class="fas fa-graduation-cap"></i> </div> <div class="edu-content"> <div class="edu-date">Jul 2014 – Jun 2017</div> <div class="edu-degree"> Bachelor of Science (B.Sc.) in Physics (Hons.) </div> <div class="edu-institute"> <a href="https://midnaporecollege.ac.in/" target="_blank" rel="noopener noreferrer"> Midnapore College (Autonomous) </a> </div> <div class="edu-location"> Midnapore, West Bengal 721101, India </div> <div class="edu-details"> <p><strong>Academic Distinction:</strong> First Class</p> </div> </div> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Biswajit Das. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
