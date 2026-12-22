@@ -387,51 +387,69 @@ nav_order: 2
 <!-- ================= ACADEMIC MILESTONES & ACHIEVEMENTS ================= -->
 
 <h2 class="edu-section-title">
-  Academic Milestones &amp; Achievements
+  Academic news &amp; achievements
 </h2>
+
+  <!-- 2026 IEEE Trainee Grant -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">Nov 2026</div>
+    <div class="milestone-title">
+      IEEE NSS MIC Trainee Grant, @ Granada, Spain
+    </div>
+  </div>
 
 <div class="milestone-timeline">
 
   <!-- 2025 Jordanov Award -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2025</div>
+    <div class="milestone-year">Nov 2025</div>
     <div class="milestone-title">
-      Valentin T. Jordanov Radiation Instrumentation Award
+      Valentin T. Jordanov Radiation Instrumentation Award, @ Tokyo, Japan
     </div>
   </div>
 
   <!-- 2025 IEEE Trainee Grant -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2025</div>
+    <div class="milestone-year">Nov 2025</div>
     <div class="milestone-title">
-      IEEE NSS MIC Trainee Grant
+      IEEE NSS MIC Trainee Grant, @ Tokyo, Japan
+    </div>
+  </div>
+
+    <!-- 2025 LBNL join -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">May 2025</div>
+    <div class="milestone-title">
+      Joined as a Berkeley Lab postdoc affiliate, @ Berkeley, CA, USA
     </div>
   </div>
 
   <!-- 2024 IEEE Trainee Grant -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2024</div>
+    <div class="milestone-year">Oct, 2024</div>
     <div class="milestone-title">
-      IEEE NSS MIC Trainee Grant
+      IEEE NSS MIC Trainee Grant, @ Tampa, USA
     </div>
   </div>
 
     <!-- 2024 Joined as UCSF postdoc  -->
   <div class="milestone-item">
-    <div class="milestone-year">2024</div>
+    <div class="milestone-year">March 2024</div>
     <div class="milestone-title">
-      New position as postdoc @ UCSF, March
+      New position as a postdoc @ University of California, San Francisco, California, USA
     </div>
   </div>
 
       <!-- Thesis defence  -->
   <div class="milestone-item">
-    <div class="milestone-year">2024</div>
+    <div class="milestone-year">Feb 2024</div>
     <div class="milestone-title">
-      Thesis defended at TIFR Mumbai; Completion of Ph.D. in Physics, February
+      Thesis defended at TIFR Mumbai; Completion of Ph.D. in Nuclear Physics
     </div>
   </div>
 
