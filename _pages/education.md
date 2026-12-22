@@ -171,7 +171,7 @@ nav_order: 2
 
 <!-- ================= RESEARCH EXPERIENCE ================= -->
 
-<h2 class="edu-section-title">Research Experience</h2>
+<h2 class="edu-section-title">Employment</h2>
 
 <!-- UCSF Postdoc -->
 
@@ -390,6 +390,15 @@ nav_order: 2
   Academic news &amp; achievements
 </h2>
 
+  <!-- 2026 IEEE conference -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">Nov 2026</div>
+    <div class="milestone-title">
+      Two oral presentations at the IEEE NSS MIC 2026 conference, @ Granada, Spain
+    </div>
+  </div>
+
   <!-- 2026 IEEE Trainee Grant -->
 
   <div class="milestone-item">
@@ -398,8 +407,8 @@ nav_order: 2
       IEEE NSS MIC Trainee Grant, @ Granada, Spain
     </div>
   </div>
-
 <div class="milestone-timeline">
+
 
   <!-- 2025 Jordanov Award -->
 
@@ -410,6 +419,7 @@ nav_order: 2
     </div>
   </div>
 
+
   <!-- 2025 IEEE Trainee Grant -->
 
   <div class="milestone-item">
@@ -418,6 +428,7 @@ nav_order: 2
       IEEE NSS MIC Trainee Grant, @ Tokyo, Japan
     </div>
   </div>
+
 
     <!-- 2025 LBNL join -->
 
@@ -453,6 +464,33 @@ nav_order: 2
     </div>
   </div>
 
+
+  <!-- 2023 Dec PhD Synopsis -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2023</div>
+    <div class="milestone-title">
+      PhD Synopsis, @ TIFR Mumbai
+    </div>
+  </div>
+
+  
+      <!-- 2023 DAE symposium  -->
+  <div class="milestone-item">
+    <div class="milestone-year">Dec 2023</div>
+    <div class="milestone-title">
+    Oral presentation at DAE symposium, IIT Indore, India.
+    </div>
+  </div>
+
+      <!-- J-PET talk 2023  -->
+  <div class="milestone-item">
+    <div class="milestone-year">July 2023</div>
+    <div class="milestone-title">
+    Invited seminar on γ-ray imaging, Jagiellonian University, Krakow, Poland.
+    </div>
+  </div>
+
       <!-- Academic visit  -->
   <div class="milestone-item">
     <div class="milestone-year">July 2023</div>
@@ -465,7 +503,7 @@ nav_order: 2
   <div class="milestone-item">
     <div class="milestone-year">June 2023</div>
     <div class="milestone-title">
-      ANIMMA 2023 conference, presented two abstracts in Lucca, Italy 
+      ANIMMA 2023 conference, presented two abstracts, @ Lucca, Italy. 
     </div>
   </div>
 
@@ -473,49 +511,54 @@ nav_order: 2
   <div class="milestone-item">
     <div class="milestone-year">June 2023</div>
     <div class="milestone-title">
-      Attended ANIMMA school, Pisa, Italy 
+      Attended International Summer School on Advancements in Nuclear Instrumentation Measurement
+Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
   <!-- 2023 Infosys-TIFR Travel Grant -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2023</div>
+    <div class="milestone-year">May 2023</div>
     <div class="milestone-title">
-      Infosys-TIFR “Leading Edge” Travel Grant Award
+      Infosys-TIFR “Leading Edge” Travel Grant Award, TIFR, India
     </div>
   </div>
 
-
-  <!-- 2023 Dec PhD Synopsis -->
+  <!-- 2022 DAE symposium -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2023</div>
+    <div class="milestone-year">May 2022</div>
     <div class="milestone-title">
-      PhD Synopsis
-    </div>
-    <div class="milestone-description">
-      Tata Institute of Fundamental Research (TIFR),
-      Mumbai, India.
+      Oral presentation DAE Symposium 2022, Cotton University, Guwahati, India.
     </div>
   </div>
+
 
   <!-- 2022 Germany visit -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2022 Germany research visit</div>
+    <div class="milestone-year">May 2022</div>
     <div class="milestone-title">
-      Research visit (three months) to GSI for FAIR phase-0 experiment and simulation of DEGAS
-    </div>
-    <div class="milestone-description">
-      GSI, Germany
+      Research visit (for three months) to GSI, Germany
     </div>
   </div>
+
+
+  <!-- 2021 ISSSO workshop -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">Oct 2021</div>
+    <div class="milestone-title">
+      Oral presentation at ISOI symposium, IISC Bangalore, India.
+    </div>
+  </div>
+
 
   <!-- 2021 Best Student Paper Award -->
 
   <div class="milestone-item">
-    <div class="milestone-year">2021</div>
+    <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
       Best Student Paper Award (1st Position), @ Prague, Czech Republic
     </div>
@@ -524,11 +567,32 @@ nav_order: 2
   <!-- 2021 ANIMMA conference -->
 
   <div class="milestone-item">
-    <div class="milestone-year">Oral presentation in ANIMMA Conference</div>
+    <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
-      ANIMMA conference 2021, @ Prague, Czech Republic
+      Plenary oral presentation at ANIMMA Conference 2021, @ Prague, Czech Republic
     </div>
   </div>
+
+
+  <!-- 2021 TIFR workshop -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">June 2021</div>
+    <div class="milestone-title">
+      Oral presentation at Indian National Gamma Ray Workshop, TIFR, Mumbai.
+    </div>
+  </div>
+
+
+  <!-- Feb 2018 Hyperfine conference -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">June 2021</div>
+    <div class="milestone-title">
+      Hyperfine conference 2018, attended, Goa, India
+    </div>
+  </div>
+
 
 
   <!-- 2017 IAPT Award -->
