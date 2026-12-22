@@ -3,9 +3,9 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: My
+first_name: Biswajit
 middle_name: 
-last_name: Name
+last_name: Das
 email: >
   biswajit.das@ucsf.edu / biwajit.das@lbl.gov / dasbiswajitphysics@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
