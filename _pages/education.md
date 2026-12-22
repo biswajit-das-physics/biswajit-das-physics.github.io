@@ -253,8 +253,8 @@ nav_order: 2
 
     <div class="edu-details">
       <p>
-        <strong>Research Topic:</strong>
-        <em>Detector developments for imaging application and gamma-ray spectroscopy</em>
+        <strong>Thesis title:</strong>
+        <em>Gamma-ray spectroscopy of ⁵⁴Cr and detector development</em>
       </p>
 
       <p>
