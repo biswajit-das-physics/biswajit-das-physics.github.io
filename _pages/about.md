@@ -34,10 +34,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am currently a Postdoctoral Researcher working with Prof. Youngho Seo (UC San Francisco and UC Berkeley) and Dr. Javier Caravaca (Berkeley Lab). My research lies at the intersection of experimental nuclear physics, radiation detector development, and advanced medical imaging, with a particular emphasis on developing novel imaging technologies for nuclear medicine and cancer theranostics.
+I am currently a Postdoctoral Researcher working with Prof. Youngho Seo (UC San Francisco and UC Berkeley) and Dr. Javier Caravaca (Berkeley Lab). My research lies at the intersection of experimental nuclear physics, detector development, and advanced medical imaging, with a particular emphasis on developing novel imaging technologies for nuclear medicine and cancer theranostics.
 
 My current research focuses on radiation detector development for emerging medical imaging modalities including Compton imaging, pair production tomography (PPT), radiopharmaceutical imaging for targeted alpha therapy (TAT), imaging of actinium-225 (<sup>225</sup>Ac) and lead-212 (<sup>212</sup>Pb), SPECT/CT imaging, collimated Compton cameras, and quantum entanglement-based imaging.
 
-Prior to my postdoctoral appointment, I completed my Integrated M.Sc.–Ph.D. program in Physics at the Tata Institute of Fundamental Research (TIFR), Mumbai, under the supervision of Prof. Rudrajyoti Palit. My doctoral research focused on experimental nuclear physics, gamma-ray spectroscopy, GEANT4 simulation, and radiation detector development. I received my Bachelor's degree in Physics (Honours) from Midnapore College (Autonomous), West Bengal, India.
+Prior to my postdoctoral appointment, I completed my Integrated M.Sc.–Ph.D. program in Physics at the Tata Institute of Fundamental Research (TIFR), Mumbai, under the supervision of Prof. Rudrajyoti Palit. My doctoral research focused on experimental nuclear physics, gamma-ray spectroscopy, GEANT4 simulation, and radiation detector development. I received my Bachelor's degree in Physics (Hons) from Midnapore College (Autonomous), West Bengal, India.
 
 My broader research goal is to bridge fundamental physics and medical imaging by translating advances in radiation detection and instrumentation into innovative imaging technologies for cancer research and for accelerating the development of novel cancer medicines for targeted therapy.
