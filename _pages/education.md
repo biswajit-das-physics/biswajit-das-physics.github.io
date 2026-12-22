@@ -90,6 +90,55 @@ nav_order: 2
   margin: 3px 0;
 }
 
+/* ================= ACADEMIC MILESTONES ================= */
+
+.milestone-timeline {
+  border-left: 2px solid #005A9C;
+  margin: 25px 0 35px 12px;
+  padding-left: 30px;
+}
+
+.milestone-item {
+  position: relative;
+  padding-bottom: 28px;
+}
+
+.milestone-item:last-child {
+  padding-bottom: 10px;
+}
+
+.milestone-item::before {
+  content: "";
+  position: absolute;
+  left: -37px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #005A9C;
+}
+
+.milestone-year {
+  color: #005A9C;
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.milestone-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.milestone-description {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--global-text-color, #333333);
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
 @media (max-width: 576px) {
   .edu-item {
     gap: 12px;
@@ -104,6 +153,14 @@ nav_order: 2
 
   .edu-degree {
     font-size: 1.1rem;
+  }
+
+  .edu-section-title {
+    font-size: 1.4rem;
+  }
+
+  .milestone-title {
+    font-size: 1.05rem;
   }
 }
 </style>
@@ -325,6 +382,92 @@ nav_order: 2
       <p><strong>Academic Distinction:</strong> First Class</p>
     </div>
   </div>
+</div>
+
+<!-- ================= ACADEMIC MILESTONES & ACHIEVEMENTS ================= -->
+
+<h2 class="edu-section-title">
+  Academic Milestones &amp; Achievements
+</h2>
+
+<div class="milestone-timeline">
+
+  <!-- 2025 Jordanov Award -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2025</div>
+    <div class="milestone-title">
+      Valentin T. Jordanov Radiation Instrumentation Award
+    </div>
+  </div>
+
+  <!-- 2025 IEEE Trainee Grant -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2025</div>
+    <div class="milestone-title">
+      IEEE NSS MIC Trainee Grant
+    </div>
+  </div>
+
+  <!-- 2024 Best Researcher Award -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2024</div>
+    <div class="milestone-title">
+      Best Researcher Award
+    </div>
+  </div>
+
+  <!-- 2024 IEEE Trainee Grant -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2024</div>
+    <div class="milestone-title">
+      IEEE NSS MIC Trainee Grant
+    </div>
+  </div>
+
+  <!-- 2023 Infosys-TIFR Travel Grant -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2023</div>
+    <div class="milestone-title">
+      Infosys-TIFR “Leading Edge” Travel Grant Award
+    </div>
+  </div>
+
+  <!-- 2023 PhD Completion -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2023</div>
+    <div class="milestone-title">
+      Completion of Ph.D. in Physics
+    </div>
+    <div class="milestone-description">
+      Tata Institute of Fundamental Research (TIFR),
+      Mumbai, India.
+    </div>
+  </div>
+
+  <!-- 2021 Best Student Paper Award -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2021</div>
+    <div class="milestone-title">
+      Best Student Paper Award (1st Position)
+    </div>
+  </div>
+
+  <!-- 2017 IAPT Award -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2017</div>
+    <div class="milestone-title">
+      IAPT Award
+    </div>
+  </div>
+
 </div>
 
 </div>
