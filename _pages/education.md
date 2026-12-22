@@ -1,8 +1,7 @@
 ---
-layout: page
+layout: default
 permalink: /education/
-title: education & Academics
-description: 
+title: education
 nav: true
 nav_order: 1
 ---
