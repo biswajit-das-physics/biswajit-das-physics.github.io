@@ -20,18 +20,18 @@ profile:
       California 94720, USA</p>
     </div>
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: false
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  scrollable: true
+  limit: 3
 ---
 
 <style>
@@ -59,3 +59,23 @@ Prior to my postdoctoral appointment, I completed my Integrated M.Sc.–Ph.D. pr
 My broader research goal is to bridge fundamental physics and medical imaging by translating advances in radiation detection and instrumentation into innovative imaging technologies for cancer research and for accelerating the development of novel radiopharmaceuticals for targeted particle therapy.
 
 </div>
+
+
+
+<div style="clear: both;"></div>
+
+<h2>
+  <a href="{{ '/publications/' | relative_url }}" style="color: inherit;">
+    selected publications
+  </a>
+</h2>
+
+{% include selected_papers.liquid %}
+
+<h2>
+  <a href="{{ '/news/' | relative_url }}" style="color: inherit;">
+    news
+  </a>
+</h2>
+
+{% include news.liquid limit=true %}
