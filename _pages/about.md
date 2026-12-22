@@ -46,6 +46,21 @@ latest_posts:
     width: 70%;
   }
 }
+
+/* Publication: author first, title second */
+.bibliography li .row > div:has(> .title):has(> .author) {
+  display: flex;
+  flex-direction: column;
+}
+
+.bibliography li .author {
+  order: -2;
+}
+
+.bibliography li .title {
+  order: -1;
+}
+  
 </style>
 
 <div class="academic-bio" markdown="1">
