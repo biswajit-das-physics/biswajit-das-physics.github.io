@@ -56,6 +56,6 @@ My current research focuses on radiation detector development for emerging medic
 
 Prior to my postdoctoral appointment, I completed my Integrated M.Sc.–Ph.D. program in Physics at the [Tata Institute of Fundamental Research (TIFR), Mumbai](https://main.tifr.res.in/), under the supervision of [Prof. Rudrajyoti Palit](https://www.tifr.res.in/~dnap/discrete-gamma-spectroscopy-of-atomic-nuclei.html). My doctoral research focused on experimental nuclear physics, gamma-ray spectroscopy, GEANT4 simulation, and radiation detector development. I received my Bachelor's degree in Physics (Hons) from [Midnapore College (Autonomous)](https://midnaporecollege.ac.in/), West Bengal, India.
 
-My broader research goal is to bridge fundamental physics and medical imaging by translating advances in radiation detection and instrumentation into innovative imaging technologies for cancer research and for accelerating the development of novel cancer medicines for targeted therapy.
+My broader research goal is to bridge fundamental physics and medical imaging by translating advances in radiation detection and instrumentation into innovative imaging technologies for cancer research and for accelerating the development of novel radiopharmaceuticals for targeted particle therapy.
 
 </div>
