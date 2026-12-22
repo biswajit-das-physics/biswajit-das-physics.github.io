@@ -20,11 +20,11 @@ profile:
       California 94720, USA</p>
     </div>
 
-selected_papers: false
+selected_papers: true
 social: true
 
 announcements:
-  enabled: false
+  enabled: true
   scrollable: true
   limit: 5
 
@@ -62,20 +62,3 @@ My broader research goal is to bridge fundamental physics and medical imaging by
 
 
 
-<div style="clear: both;"></div>
-
-<h2>
-  <a href="{{ '/publications/' | relative_url }}" style="color: inherit;">
-    selected publications
-  </a>
-</h2>
-
-{% include selected_papers.liquid %}
-
-<h2>
-  <a href="{{ '/news/' | relative_url }}" style="color: inherit;">
-    news
-  </a>
-</h2>
-
-{% include news.liquid limit=true %}
