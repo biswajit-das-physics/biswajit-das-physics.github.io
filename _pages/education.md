@@ -410,21 +410,52 @@ nav_order: 2
     </div>
   </div>
 
-  <!-- 2024 Best Researcher Award -->
-
-  <div class="milestone-item">
-    <div class="milestone-year">2024</div>
-    <div class="milestone-title">
-      Best Researcher Award
-    </div>
-  </div>
-
   <!-- 2024 IEEE Trainee Grant -->
 
   <div class="milestone-item">
     <div class="milestone-year">2024</div>
     <div class="milestone-title">
       IEEE NSS MIC Trainee Grant
+    </div>
+  </div>
+
+    <!-- 2024 Joined as UCSF postdoc  -->
+  <div class="milestone-item">
+    <div class="milestone-year">2024</div>
+    <div class="milestone-title">
+      New position as postdoc @ UCSF, March
+    </div>
+  </div>
+
+      <!-- Thesis defence  -->
+  <div class="milestone-item">
+    <div class="milestone-year">2024</div>
+    <div class="milestone-title">
+      Thesis defended at TIFR Mumbai; Completion of Ph.D. in Physics, February
+    </div>
+  </div>
+
+      <!-- Academic visit  -->
+  <div class="milestone-item">
+    <div class="milestone-year">July 2023</div>
+    <div class="milestone-title">
+      Academic lab visit in the J-PET group (Prof. Pawel Moskal) in Poland for one month 
+    </div>
+  </div>
+
+      <!-- ANNIMA conference 2023  -->
+  <div class="milestone-item">
+    <div class="milestone-year">June 2023</div>
+    <div class="milestone-title">
+      ANIMMA 2023 conference, presented two abstracts in Lucca, Italy 
+    </div>
+  </div>
+
+        <!-- ANNIMA School 2023  -->
+  <div class="milestone-item">
+    <div class="milestone-year">June 2023</div>
+    <div class="milestone-title">
+      Attended ANIMMA school, Pisa, Italy 
     </div>
   </div>
 
@@ -437,16 +468,29 @@ nav_order: 2
     </div>
   </div>
 
-  <!-- 2023 PhD Completion -->
+
+  <!-- 2023 Dec PhD Synopsis -->
 
   <div class="milestone-item">
     <div class="milestone-year">2023</div>
     <div class="milestone-title">
-      Completion of Ph.D. in Physics
+      PhD Synopsis
     </div>
     <div class="milestone-description">
       Tata Institute of Fundamental Research (TIFR),
       Mumbai, India.
+    </div>
+  </div>
+
+  <!-- 2022 Germany visit -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">2022 Germany research visit</div>
+    <div class="milestone-title">
+      Research visit (three months) to GSI for FAIR phase-0 experiment and simulation of DEGAS
+    </div>
+    <div class="milestone-description">
+      GSI, Germany
     </div>
   </div>
 
@@ -455,9 +499,19 @@ nav_order: 2
   <div class="milestone-item">
     <div class="milestone-year">2021</div>
     <div class="milestone-title">
-      Best Student Paper Award (1st Position)
+      Best Student Paper Award (1st Position), @ Prague, Czech Republic
     </div>
   </div>
+
+  <!-- 2021 ANIMMA conference -->
+
+  <div class="milestone-item">
+    <div class="milestone-year">Oral presentation in ANIMMA Conference</div>
+    <div class="milestone-title">
+      ANIMMA conference 2021, @ Prague, Czech Republic
+    </div>
+  </div>
+
 
   <!-- 2017 IAPT Award -->
 
