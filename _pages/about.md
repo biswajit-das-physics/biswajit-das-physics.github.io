@@ -60,7 +60,11 @@ latest_posts:
 .bibliography li .title {
   order: -1;
 }
-  
+
+  /* Capitalize the first letter of Selected publications */
+h2:has(+ .publications)::first-letter {
+  text-transform: uppercase;
+}
 </style>
 
 <div class="academic-bio" markdown="1">
