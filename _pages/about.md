@@ -47,6 +47,20 @@ latest_posts:
   }
 }
 
+/* Academic blue hyperlinks */
+.academic-bio a,
+.post-header a {
+  color: #005A9C !important;
+  text-decoration: none;
+}
+
+/* Hyperlink hover effect */
+.academic-bio a:hover,
+.post-header a:hover {
+  color: #003366 !important;
+  text-decoration: underline;
+}
+
 /* Publication: author first, title second */
 .bibliography li .row > div:has(> .title):has(> .author) {
   display: flex;
@@ -61,7 +75,7 @@ latest_posts:
   order: -1;
 }
 
-  /* Capitalize the first letter of Selected publications */
+/* Capitalize Selected publications */
 h2:has(+ .publications)::first-letter {
   text-transform: uppercase;
 }
