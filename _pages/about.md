@@ -50,14 +50,14 @@ latest_posts:
 /* Academic blue hyperlinks */
 .academic-bio a,
 .post-header a {
-  color: #005A9C !important;
+  color: #2457C5 !important;
   text-decoration: none;
 }
 
 /* Hyperlink hover effect */
 .academic-bio a:hover,
 .post-header a:hover {
-  color: #003366 !important;
+  color: #2457C5 !important;
   text-decoration: underline;
 }
 
@@ -83,11 +83,9 @@ h2:has(+ .publications)::first-letter {
 
 <div class="academic-bio" markdown="1">
 
-I am currently a Postdoctoral Researcher working with [Prof. Youngho Seo](https://profiles.ucsf.edu/youngho.seo) ([UC San Francisco](https://www.ucsf.edu/) and [UC Berkeley](https://nuc.berkeley.edu/faculty/)) and [Dr. Javier Caravaca](https://www.javiercaravacaphd.com/about-me) ([Berkeley Lab](https://nuclearscience.lbl.gov/)). My research lies at the intersection of experimental nuclear physics, detector development, and advanced medical imaging, with a particular emphasis on developing novel imaging technologies for nuclear medicine and cancer theranostics.
+I am currently a Postdoctoral Researcher working with [Prof. Youngho Seo](https://profiles.ucsf.edu/youngho.seo) ([UC San Francisco](https://www.ucsf.edu/) and [UC Berkeley](https://nuc.berkeley.edu/faculty/)) and [Dr. Javier Caravaca](https://www.javiercaravacaphd.com/about-me) ([Berkeley Lab](https://nuclearscience.lbl.gov/)). Before my postdoctoral appointment, I completed my Integrated M.Sc.–Ph.D. program in Physics at the [Tata Institute of Fundamental Research (TIFR), Mumbai](https://main.tifr.res.in/), under the supervision of [Prof. Rudrajyoti Palit](https://www.tifr.res.in/~dnap/discrete-gamma-spectroscopy-of-atomic-nuclei.html). I received my Bachelor's degree in Physics (Hons) from [Midnapore College (Autonomous)](https://midnaporecollege.ac.in/), West Bengal, India.
 
-My current research focuses on radiation detector development for emerging medical imaging modalities including Compton imaging, pair production tomography (PPT), radiopharmaceutical imaging for targeted alpha therapy (TAT), imaging of <sup>225</sup>Ac and <sup>212</sup>Pb, SPECT/CT imaging, collimated Compton cameras, and quantum entanglement-based imaging.
-
-Prior to my postdoctoral appointment, I completed my Integrated M.Sc.–Ph.D. program in Physics at the [Tata Institute of Fundamental Research (TIFR), Mumbai](https://main.tifr.res.in/), under the supervision of [Prof. Rudrajyoti Palit](https://www.tifr.res.in/~dnap/discrete-gamma-spectroscopy-of-atomic-nuclei.html). My doctoral research focused on experimental nuclear physics, gamma-ray spectroscopy, GEANT4 simulation, and radiation detector development. I received my Bachelor's degree in Physics (Hons) from [Midnapore College (Autonomous)](https://midnaporecollege.ac.in/), West Bengal, India.
+Research interest: My research lies at the intersection of experimental nuclear physics, detector development, and advanced medical imaging, with a particular emphasis on developing novel imaging technologies for nuclear medicine and cancer theranostics. My current research focuses on radiation detector development for emerging medical imaging modalities including Compton imaging, pair production tomography (PPT), radiopharmaceutical imaging for targeted alpha therapy (TAT), imaging of <sup>225</sup>Ac and <sup>212</sup>Pb, SPECT/CT imaging, collimated Compton cameras, and quantum entanglement-based imaging. My doctoral research focused on experimental nuclear physics, gamma-ray spectroscopy, transfer reactions, GEANT4 simulation, and radiation detector development. 
 
 My broader research goal is to bridge fundamental physics and medical imaging to save lives by translating advances in radiation detection and instrumentation into innovative imaging technologies that advance cancer research and accelerate the development of novel radiopharmaceuticals for targeted particle therapy.
 
