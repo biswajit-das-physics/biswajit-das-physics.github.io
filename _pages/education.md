@@ -391,7 +391,6 @@ nav_order: 2
 </h2>
 
   <!-- 2026 IEEE conference -->
-
   <div class="milestone-item">
     <div class="milestone-year">Nov 2026</div>
     <div class="milestone-title">
@@ -400,7 +399,6 @@ nav_order: 2
   </div>
 
   <!-- 2026 IEEE Trainee Grant -->
-
   <div class="milestone-item">
     <div class="milestone-year">Nov 2026</div>
     <div class="milestone-title">
@@ -408,10 +406,18 @@ nav_order: 2
     </div>
   </div>
 <div class="milestone-timeline">
+  
+
+  <!-- 2026 Theranostics paper-->
+  <div class="milestone-item">
+    <div class="milestone-year">Oct 2026</div>
+    <div class="milestone-title">
+      Paper accepted in Theranostics journal (I.F. = 14.9) on pair production tomography.
+    </div>
+  </div>
 
 
   <!-- 2025 Jordanov Award -->
-
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
     <div class="milestone-title">
@@ -419,9 +425,16 @@ nav_order: 2
     </div>
   </div>
 
+  <!-- 2025 IEEE conference -->
+  <div class="milestone-item">
+    <div class="milestone-year">Nov 2025</div>
+    <div class="milestone-title">
+      Oral presentations at the IEEE NSS MIC 2025 conference (joint session), @ Tokyo, Japan
+    </div>
+  </div>
 
+  
   <!-- 2025 IEEE Trainee Grant -->
-
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
     <div class="milestone-title">
@@ -431,22 +444,22 @@ nav_order: 2
 
 
     <!-- 2025 LBNL join -->
-
   <div class="milestone-item">
     <div class="milestone-year">May 2025</div>
     <div class="milestone-title">
-      Joined as a Berkeley Lab postdoc affiliate, @ Berkeley, CA, USA
+      Joined as a postdoc affiliate @ Berkeley Lab, Berkeley, USA
     </div>
   </div>
 
-  <!-- 2024 IEEE Trainee Grant -->
 
+  <!-- 2024 IEEE Trainee Grant -->
   <div class="milestone-item">
     <div class="milestone-year">Oct, 2024</div>
     <div class="milestone-title">
       IEEE NSS MIC Trainee Grant, @ Tampa, USA
     </div>
   </div>
+
 
     <!-- 2024 Joined as UCSF postdoc  -->
   <div class="milestone-item">
@@ -455,6 +468,7 @@ nav_order: 2
       New position as a postdoc @ University of California, San Francisco, California, USA
     </div>
   </div>
+
 
       <!-- Thesis defence  -->
   <div class="milestone-item">
@@ -466,9 +480,8 @@ nav_order: 2
 
 
   <!-- 2023 Dec PhD Synopsis -->
-
   <div class="milestone-item">
-    <div class="milestone-year">2023</div>
+    <div class="milestone-year">Dec 2023</div>
     <div class="milestone-title">
       PhD Synopsis, @ TIFR Mumbai
     </div>
@@ -483,6 +496,7 @@ nav_order: 2
     </div>
   </div>
 
+
       <!-- J-PET talk 2023  -->
   <div class="milestone-item">
     <div class="milestone-year">July 2023</div>
@@ -490,6 +504,7 @@ nav_order: 2
     Invited seminar on γ-ray imaging, Jagiellonian University, Krakow, Poland.
     </div>
   </div>
+
 
       <!-- Academic visit  -->
   <div class="milestone-item">
@@ -499,6 +514,7 @@ nav_order: 2
     </div>
   </div>
 
+
       <!-- ANNIMA conference 2023  -->
   <div class="milestone-item">
     <div class="milestone-year">June 2023</div>
@@ -506,6 +522,7 @@ nav_order: 2
       ANIMMA 2023 conference, presented two abstracts, @ Lucca, Italy. 
     </div>
   </div>
+
 
         <!-- ANNIMA School 2023  -->
   <div class="milestone-item">
@@ -525,8 +542,8 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-  <!-- 2022 DAE symposium -->
 
+  <!-- 2022 DAE symposium -->
   <div class="milestone-item">
     <div class="milestone-year">May 2022</div>
     <div class="milestone-title">
@@ -535,8 +552,8 @@ Methods and their Applications, Pisa University, Italy.
   </div>
 
 
-  <!-- 2022 Germany visit -->
 
+  <!-- 2022 Germany visit -->
   <div class="milestone-item">
     <div class="milestone-year">May 2022</div>
     <div class="milestone-title">
@@ -546,7 +563,6 @@ Methods and their Applications, Pisa University, Italy.
 
 
   <!-- 2021 ISSSO workshop -->
-
   <div class="milestone-item">
     <div class="milestone-year">Oct 2021</div>
     <div class="milestone-title">
@@ -556,7 +572,6 @@ Methods and their Applications, Pisa University, Italy.
 
 
   <!-- 2021 Best Student Paper Award -->
-
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
@@ -564,8 +579,8 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-  <!-- 2021 ANIMMA conference -->
 
+  <!-- 2021 ANIMMA conference -->
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
@@ -575,7 +590,6 @@ Methods and their Applications, Pisa University, Italy.
 
 
   <!-- 2021 TIFR workshop -->
-
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
@@ -585,7 +599,6 @@ Methods and their Applications, Pisa University, Italy.
 
 
   <!-- Feb 2018 Hyperfine conference -->
-
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
@@ -596,14 +609,35 @@ Methods and their Applications, Pisa University, Italy.
 
 
   <!-- 2017 IAPT Award -->
-
   <div class="milestone-item">
     <div class="milestone-year">2017</div>
     <div class="milestone-title">
-      IAPT Award
+      National Graduate Physics Examination (NGPE), ranked among the national top 27 students
     </div>
   </div>
 
-</div>
 
+    <!-- 2017 JEST -->
+  <div class="milestone-item">
+    <div class="milestone-year">Apr 2017</div>
+    <div class="milestone-title">
+      Qualified JEST; AIR: 10
+    </div>
+  </div>
+
+    <!-- 2017 IIT JAM -->
+  <div class="milestone-item">
+    <div class="milestone-year">Apr 2017</div>
+    <div class="milestone-title">
+      Qualified IIT JAM (Joint Admission Test for Masters); AIR: 46
+    </div>
+  </div>
+
+
+
+
+
+
+
+</div>
 </div>
