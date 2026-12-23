@@ -79,6 +79,21 @@ latest_posts:
 h2:has(+ .publications)::first-letter {
   text-transform: uppercase;
 }
+
+
+/* DOI button text in Classic Blue */
+.bibliography .links a[href*="doi.org"] {
+  color: #2457C5 !important;
+}
+
+/* DOI button hover effect */
+.bibliography .links a[href*="doi.org"]:hover {
+  color: #2457C5 !important;
+}
+
+
+
+  
 </style>
 
 <div class="academic-bio" markdown="1">
