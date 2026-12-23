@@ -533,12 +533,12 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-  <!-- 2023 Infosys-TIFR Travel Grant -->
 
+  <!-- 2023 Infosys-TIFR Travel Grant -->
   <div class="milestone-item">
     <div class="milestone-year">May 2023</div>
     <div class="milestone-title">
-      Infosys-TIFR “Leading Edge” Travel Grant Award, TIFR, India
+      Infosys-TIFR “Leading Edge” Travel Grant Award, TIFR, India.
     </div>
   </div>
 
@@ -552,12 +552,11 @@ Methods and their Applications, Pisa University, Italy.
   </div>
 
 
-
   <!-- 2022 Germany visit -->
   <div class="milestone-item">
     <div class="milestone-year">May 2022</div>
     <div class="milestone-title">
-      Research visit (for three months) to GSI, Germany
+      Research visit (for three months) to GSI, Germany.
     </div>
   </div>
 
@@ -575,7 +574,7 @@ Methods and their Applications, Pisa University, Italy.
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
-      Best Student Paper Award (1st Position), @ Prague, Czech Republic
+      Best Student Paper Award (1st Position), @ Prague, Czech Republic.
     </div>
   </div>
 
@@ -584,7 +583,7 @@ Methods and their Applications, Pisa University, Italy.
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
-      Plenary oral presentation at ANIMMA Conference 2021, @ Prague, Czech Republic
+      Plenary oral presentation at ANIMMA Conference 2021, @ Prague, Czech Republic.
     </div>
   </div>
 
@@ -598,21 +597,55 @@ Methods and their Applications, Pisa University, Italy.
   </div>
 
 
-  <!-- Feb 2018 Hyperfine conference -->
+  <!-- Feb 2019 Hyperfine conference -->
   <div class="milestone-item">
-    <div class="milestone-year">June 2021</div>
+    <div class="milestone-year">Feb 2019</div>
     <div class="milestone-title">
-      Hyperfine conference 2018, attended, Goa, India
+      Hyperfine conference 2019, attended, Goa, India.
+    </div>
+  </div>
+
+    <!-- Feb 2018 FIG18 conference -->
+  <div class="milestone-item">
+    <div class="milestone-year">Feb 2018</div>
+    <div class="milestone-title">
+      Frontiers in Gamma Ray Spectroscopy FIG18 conference, attended at TIFR.
     </div>
   </div>
 
 
-
-  <!-- 2017 IAPT Award -->
+  <!-- MSc admission -->
   <div class="milestone-item">
-    <div class="milestone-year">2017</div>
+    <div class="milestone-year">Aug 2017</div>
     <div class="milestone-title">
-      National Graduate Physics Examination (NGPE), ranked among the national top 27 students
+      Took admission for Int-PhD program @ TIFR Mumbai.
+    </div>
+  </div>
+
+
+  <!-- MSc selection -->
+  <div class="milestone-item">
+    <div class="milestone-year">May-Jul 2017</div>
+    <div class="milestone-title">
+      Selected for the Int-PhD program at TIFR Mumbai, IMSC Chennai, IISER Pune,  TIFR Hyderabad, IIT Kanpur, IISER Kolkata, etc. (finally taken admission @ TIFR Mumbai). 
+    </div>
+  </div>
+
+
+  <!-- 2017 IIT Kanpur-->
+  <div class="milestone-item">
+    <div class="milestone-year">Jun 2017</div>
+    <div class="milestone-title">
+      Offer letter for admission to the M.Sc. through JAM @ IIT Kanpur
+    </div>
+  </div>
+
+
+    <!-- 2017 IIT JAM -->
+  <div class="milestone-item">
+    <div class="milestone-year">May 2017</div>
+    <div class="milestone-title">
+      Qualified IIT JAM (Joint Admission Test for Masters); AIR: 46
     </div>
   </div>
 
@@ -625,16 +658,14 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-    <!-- 2017 IIT JAM -->
+  
+  <!-- 2017 NGPE Award -->
   <div class="milestone-item">
     <div class="milestone-year">Apr 2017</div>
     <div class="milestone-title">
-      Qualified IIT JAM (Joint Admission Test for Masters); AIR: 46
+      National Graduate Physics Examination (NGPE), ranked among the national top 27 students
     </div>
   </div>
-
-
-
 
 
 
