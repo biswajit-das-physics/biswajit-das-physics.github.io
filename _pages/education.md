@@ -442,7 +442,6 @@ nav_order: 2
     </div>
   </div>
 
-
     <!-- 2025 LBNL join -->
   <div class="milestone-item">
     <div class="milestone-year">May 2025</div>
@@ -452,6 +451,20 @@ nav_order: 2
   </div>
 
 
+
+
+
+
+
+
+  <!-- 2024 IEEE conference -->
+  <div class="milestone-item">
+    <div class="milestone-year">Nov 2024</div>
+    <div class="milestone-title">
+      Oral presentations at the IEEE NSS MIC 2024 conference, @ Tampa, USA
+    </div>
+  </div>
+
   <!-- 2024 IEEE Trainee Grant -->
   <div class="milestone-item">
     <div class="milestone-year">Oct, 2024</div>
@@ -460,6 +473,26 @@ nav_order: 2
     </div>
   </div>
 
+  <!-- 2024 Radiology Research Symposium -->
+  <div class="milestone-item">
+    <div class="milestone-year">Sept 2024</div>
+    <div class="milestone-title">
+      Oral presentation at the 21st Radiology Research Symposium, San Francisco, California, USA.
+    </div>
+
+  <!-- 2024 Invited talk at Anjaneya University -->
+  <div class="milestone-item">
+    <div class="milestone-year">Sept 2024</div>
+    <div class="milestone-title">
+    Invited talk on “Nuclear medical imaging” at Anjaneya University, India.
+    </div>
+
+  <!-- 2024 Invited lecture on GEANT4 school at IUAC -->
+  <div class="milestone-item">
+    <div class="milestone-year">Apr 2024</div>
+    <div class="milestone-title">
+    Invited lectures delivered at a school named “School on Detectors and GEANT4 Simulations” at IUAC Delhi, India.
+    </div>
 
     <!-- 2024 Joined as UCSF postdoc  -->
   <div class="milestone-item">
@@ -469,7 +502,6 @@ nav_order: 2
     </div>
   </div>
 
-
       <!-- Thesis defence  -->
   <div class="milestone-item">
     <div class="milestone-year">Feb 2024</div>
@@ -477,6 +509,9 @@ nav_order: 2
       Thesis defended at TIFR Mumbai; Completion of Ph.D. in Nuclear Physics
     </div>
   </div>
+
+
+
 
 
   <!-- 2023 Dec PhD Synopsis -->
@@ -506,11 +541,11 @@ nav_order: 2
   </div>
 
 
-      <!-- Academic visit  -->
+      <!-- 2023 Academic visit  -->
   <div class="milestone-item">
     <div class="milestone-year">July 2023</div>
     <div class="milestone-title">
-      Academic lab visit in the J-PET group (Prof. Pawel Moskal) in Poland for one month 
+      Academic lab visit in the J-PET group (Prof. Pawel Moskal) for one month @ Krakow, Poland 
     </div>
   </div>
 
@@ -529,36 +564,65 @@ nav_order: 2
     <div class="milestone-year">June 2023</div>
     <div class="milestone-title">
       Attended International Summer School on Advancements in Nuclear Instrumentation Measurement
-Methods and their Applications, Pisa University, Italy.
+Methods and their Applications @ Pisa University, Italy.
     </div>
   </div>
 
 
   <!-- 2023 Infosys-TIFR Travel Grant -->
   <div class="milestone-item">
-    <div class="milestone-year">May 2023</div>
+    <div class="milestone-year">Mar 2023</div>
     <div class="milestone-title">
-      Infosys-TIFR “Leading Edge” Travel Grant Award, TIFR, India.
+      Infosys-TIFR “Leading Edge” Travel Grant, TIFR, India.
     </div>
   </div>
+
+
 
 
   <!-- 2022 DAE symposium -->
   <div class="milestone-item">
     <div class="milestone-year">May 2022</div>
     <div class="milestone-title">
-      Oral presentation DAE Symposium 2022, Cotton University, Guwahati, India.
+      Oral presentation DAE Symposium 2022, Cotton University @ Guwahati, India.
     </div>
   </div>
 
+    <!-- 2022 GEANT4 school - advance course -->
+  <div class="milestone-item">
+    <div class="milestone-year">Oct 2022</div>
+    <div class="milestone-title">
+     Got technical training from "Geant4 Advanced Course 2022" organized by CERN, Geneva. 
+    </div>
+  </div>
+
+  <!-- 2022 IDATEN collaboration workshop -->
+  <div class="milestone-item">
+    <div class="milestone-year">June 2022</div>
+    <div class="milestone-title">
+      Participated in the IDATEN collaboration workshop in person @ GSI, Germany.
+    </div>
+  </div>
 
   <!-- 2022 Germany visit -->
   <div class="milestone-item">
-    <div class="milestone-year">May 2022</div>
+    <div class="milestone-year">May-July 2022</div>
     <div class="milestone-title">
       Research visit (for three months) to GSI, Germany.
     </div>
   </div>
+
+    <!-- 2022 GEANT4 school - 1st step -->
+  <div class="milestone-item">
+    <div class="milestone-year">May 2022</div>
+    <div class="milestone-title">
+     Got technical training from "First steps with GEANT4 school" organized by CERN, Geneva. 
+    </div>
+  </div>
+
+
+
+
 
 
   <!-- 2021 ISSSO workshop -->
@@ -569,6 +633,13 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
+  <!-- 2021 ECT Talent school -->
+  <div class="milestone-item">
+    <div class="milestone-year">July 2021</div>
+    <div class="milestone-title">
+       Attended ECT* TALENT online School on Machine Learning applied to Nuclear Physics experiment held @ Trento, Italy.
+    </div>
+  </div>
 
   <!-- 2021 Best Student Paper Award -->
   <div class="milestone-item">
@@ -578,21 +649,37 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-
   <!-- 2021 ANIMMA conference -->
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
-      Plenary oral presentation at ANIMMA Conference 2021, @ Prague, Czech Republic.
+      Plenary oral presentation at ANIMMA Conference 2021 @ Prague, Czech Republic.
     </div>
   </div>
-
 
   <!-- 2021 TIFR workshop -->
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
     <div class="milestone-title">
-      Oral presentation at Indian National Gamma Ray Workshop, TIFR, Mumbai.
+      Oral presentation at Indian National Gamma Ray Workshop @ TIFR, Mumbai.
+    </div>
+  </div>
+
+
+
+  <!-- 2020 ELI-NP Autumn School -->
+  <div class="milestone-item">
+    <div class="milestone-year">Nov 2020</div>
+    <div class="milestone-title">
+     Participated in the ELI-NP Autumn School held online @ ELINP, Romania.
+    </div>
+  </div>
+
+  <!-- 2020 SFR -->
+  <div class="milestone-item">
+    <div class="milestone-year">Mar 2020</div>
+    <div class="milestone-title">
+      Started SFR @ TIFR, Mumbai.
     </div>
   </div>
 
@@ -601,11 +688,19 @@ Methods and their Applications, Pisa University, Italy.
   <div class="milestone-item">
     <div class="milestone-year">Feb 2019</div>
     <div class="milestone-title">
-      Hyperfine conference 2019, attended, Goa, India.
+      Hyperfine conference 2019, attended @ Goa, India.
     </div>
   </div>
 
-    <!-- Feb 2018 FIG18 conference -->
+  <!-- 2018 JRF started -->
+  <div class="milestone-item">
+    <div class="milestone-year">Aug 2018</div>
+    <div class="milestone-title">
+      Started JRF @ TIFR Mumbai.
+    </div>
+  </div>
+
+      <!-- Feb 2018 FIG18 conference -->
   <div class="milestone-item">
     <div class="milestone-year">Feb 2018</div>
     <div class="milestone-title">
@@ -613,15 +708,15 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
+  
 
-  <!-- MSc admission -->
+  <!-- 2017 MSc admission -->
   <div class="milestone-item">
     <div class="milestone-year">Aug 2017</div>
     <div class="milestone-title">
-      Took admission for Int-PhD program @ TIFR Mumbai.
+      Started Int-PhD program in Physics @ TIFR Mumbai.
     </div>
   </div>
-
 
   <!-- MSc selection -->
   <div class="milestone-item">
@@ -631,7 +726,6 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-
   <!-- 2017 IIT Kanpur-->
   <div class="milestone-item">
     <div class="milestone-year">Jun 2017</div>
@@ -639,7 +733,6 @@ Methods and their Applications, Pisa University, Italy.
       Offer letter for admission to the M.Sc. through JAM @ IIT Kanpur
     </div>
   </div>
-
 
     <!-- 2017 IIT JAM -->
   <div class="milestone-item">
@@ -649,21 +742,20 @@ Methods and their Applications, Pisa University, Italy.
     </div>
   </div>
 
-
     <!-- 2017 JEST -->
   <div class="milestone-item">
     <div class="milestone-year">Apr 2017</div>
     <div class="milestone-title">
-      Qualified JEST; AIR: 10
+      Qualified JEST (for Int-PhD program); AIR: 10
     </div>
   </div>
-
   
   <!-- 2017 NGPE Award -->
   <div class="milestone-item">
     <div class="milestone-year">Apr 2017</div>
     <div class="milestone-title">
-      National Graduate Physics Examination (NGPE), ranked among the national top 27 students
+      National Graduate Physics Examination (NGPE), ranked among the national top 27 students.
+      In the written exam, AIR: 1st
     </div>
   </div>
 
