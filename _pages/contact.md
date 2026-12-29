@@ -144,8 +144,8 @@ linkedin_url: ""
 <section class="contact-profile">
   <h2>Dr. Biswajit Das</h2>
 
-  <p>Postdoctoral Researcher, University of California, San Francisco (UCSF)<br>
-  Postdoctoral affiliate, Lawrence Berkeley National Laboratory (LBNL)</p>
+  <p>Postdoctoral Researcher, University of California, San Francisco (UCSF), California, USA<br>
+  Postdoctoral affiliate, Lawrence Berkeley National Laboratory (LBNL), Berkeley, California, USA</p>
 
 <p>
   <strong>Email:</strong><br>
