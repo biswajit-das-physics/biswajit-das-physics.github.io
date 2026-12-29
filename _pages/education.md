@@ -472,7 +472,6 @@ nav_order: 2
 </a>
 </div>
 
-</div>
 
 
 
@@ -516,7 +515,6 @@ nav_order: 2
 </a>
 </div>
 
-</div>
 
 
 
