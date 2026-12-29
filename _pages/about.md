@@ -21,7 +21,7 @@ profile:
     </div>
 
 selected_papers: true
-social: true
+social: false
 
 announcements:
   enabled: false
