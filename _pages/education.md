@@ -163,6 +163,46 @@ nav_order: 2
     font-size: 1.05rem;
   }
 }
+
+
+/* Institution logos */
+
+.edu-institute-logo {
+  flex: 0 0 155px;
+  align-self: center;
+  margin-left: auto;
+  margin-right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.edu-institute-logo img {
+  width: 100%;
+  height: 105px;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.edu-institute-logo:hover img {
+  transform: scale(1.06);
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 576px) {
+  .edu-institute-logo {
+    flex: 0 0 75px;
+    margin-right: 0;
+  }
+
+  .edu-institute-logo img {
+    height: 65px;
+  }
+}
+
+
+  
 </style>
 
 <div class="edu-page">
@@ -176,11 +216,13 @@ nav_order: 2
 <!-- UCSF Postdoc -->
 
 <div class="edu-item">
+
   <div class="edu-icon">
     <i class="fas fa-briefcase"></i>
   </div>
 
   <div class="edu-content">
+
     <div class="edu-date">Mar 2024 – Present</div>
 
     <div class="edu-degree">
@@ -188,7 +230,8 @@ nav_order: 2
     </div>
 
     <div class="edu-institute">
-      <a href="https://www.ucsf.edu/" target="_blank" rel="noopener noreferrer">
+      <a href="https://www.ucsf.edu/" target="_blank"
+         rel="noopener noreferrer">
         University of California, San Francisco (UCSF)
       </a>
     </div>
@@ -200,14 +243,32 @@ nav_order: 2
     <div class="edu-details">
       <p>
         <strong>PI:</strong>
-        <a href="https://profiles.ucsf.edu/youngho.seo" target="_blank" rel="noopener noreferrer">
+        <a href="https://profiles.ucsf.edu/youngho.seo"
+           target="_blank" rel="noopener noreferrer">
           Prof. Youngho Seo
         </a>
         (UC San Francisco and UC Berkeley)
       </p>
     </div>
+
   </div>
+
+  <!-- UCSF Logo -->
+
+  <a class="edu-institute-logo"
+     href="https://www.ucsf.edu/"
+     target="_blank" rel="noopener noreferrer">
+
+    <img src="{{ '/assets/img/UCSF_logo.jpg' | relative_url }}"
+         alt="UCSF Logo">
+
+  </a>
+
 </div>
+
+
+
+
 
 <!-- Berkeley Lab Postdoc Affiliate -->
 
@@ -243,7 +304,25 @@ nav_order: 2
       </p>
     </div>
   </div>
+
+<!-- LBNL Logo -->
+
+<a class="edu-institute-logo"
+   href="https://www.lbl.gov/"
+   target="_blank" rel="noopener noreferrer">
+
+  <img src="{{ '/assets/img/Berkeley_Lab.jpg' | relative_url }}"
+       alt="Berkeley Lab Logo">
+
+</a>
+  
 </div>
+
+
+
+
+
+
 
 <!-- TIFR Research Associate -->
 
@@ -278,7 +357,22 @@ nav_order: 2
       </p>
     </div>
   </div>
+  <!-- TIFR Logo -->
+
+<a class="edu-institute-logo"
+   href="https://main.tifr.res.in/"
+   target="_blank" rel="noopener noreferrer">
+
+  <img src="{{ '/assets/img/TIFR_Logo.png' | relative_url }}"
+       alt="TIFR Mumbai Logo">
+
+</a>
 </div>
+
+
+
+
+
 
 <!-- ================= EDUCATION ================= -->
 
@@ -322,7 +416,21 @@ nav_order: 2
       </p>
     </div>
   </div>
+    <!-- TIFR Logo -->
+
+<a class="edu-institute-logo"
+   href="https://main.tifr.res.in/"
+   target="_blank" rel="noopener noreferrer">
+
+  <img src="{{ '/assets/img/TIFR_Logo.png' | relative_url }}"
+       alt="TIFR Mumbai Logo">
+
+</a>
 </div>
+
+</div>
+
+
 
 <!-- MSc -->
 
@@ -352,7 +460,21 @@ nav_order: 2
       <p><strong>Academic Distinction:</strong> First Class</p>
     </div>
   </div>
+    <!-- TIFR Logo -->
+
+<a class="edu-institute-logo"
+   href="https://main.tifr.res.in/"
+   target="_blank" rel="noopener noreferrer">
+
+  <img src="{{ '/assets/img/TIFR_Logo.png' | relative_url }}"
+       alt="TIFR Mumbai Logo">
+
+</a>
 </div>
+
+</div>
+
+
 
 <!-- BSc -->
 
@@ -382,6 +504,18 @@ nav_order: 2
       <p><strong>Academic Distinction:</strong> First Class</p>
     </div>
   </div>
+    <!-- Midnapore college Logo -->
+
+<a class="edu-institute-logo"
+   href="https://midnaporecollege.ac.in/"
+   target="_blank" rel="noopener noreferrer">
+
+  <img src="{{ '/assets/img/Midnapore_College_logo.png' | relative_url }}"
+       alt="Midnapore College Logo">
+
+</a>
+</div>
+
 </div>
 
 
