@@ -292,7 +292,7 @@ nav_order: 2.5
   </div>
 
   <div class="milestone-item">
-    <div class="milestone-year">Apr 2017</div>
+    <div class="milestone-year">Feb 2017</div>
     <div class="milestone-title">National Graduate Physics Examination (NGPE), ranked among the national top 27 students. In the written exam, AIR: 1st</div>
   </div>
 
