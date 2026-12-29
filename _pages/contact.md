@@ -145,16 +145,23 @@ linkedin_url: ""
   <h2>Dr. Biswajit Das</h2>
 
   <p>Postdoctoral Researcher, University of California, San Francisco (UCSF)<br>
-  Postdoctoral Affiliate, Lawrence Berkeley National Laboratory (LBNL)</p>
+  Postdoctoral affiliate, Lawrence Berkeley National Laboratory (LBNL)</p>
 
-  {% assign primary_email = page.contact_email | default: site.data.socials.email | default: site.email %}
-  {% if primary_email != blank and primary_email != 'you@example.com' %}
-  <p><strong>Email:</strong> <a href="mailto:{{ primary_email | escape }}">{{ primary_email | escape }}</a></p>
-  {% endif %}
+<p>
+  <strong>Email:</strong><br>
 
-  {% if page.second_email != blank %}
-  <p><strong>Alternative email:</strong> <a href="mailto:{{ page.second_email | escape }}">{{ page.second_email | escape }}</a></p>
-  {% endif %}
+  UCSF:
+  <a href="mailto:biswajit.das@ucsf.edu">biswajit.das@ucsf.edu</a><br>
+
+  LBNL:
+  <a href="mailto:biswajit.das@lbl.gov">biswajit.das@lbl.gov</a><br>
+
+  TIFR:
+  <a href="mailto:biswajit.das@tifr.res.in">biswajit.das@tifr.res.in</a><br>
+
+  Personal:
+  <a href="mailto:dasbiswajitphysics@gmail.com">dasbiswajitphysics@gmail.com</a>
+</p>
 
   <div class="contact-profile-links">
     <a href="https://scholar.google.com/citations?user=f9LO6loAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
