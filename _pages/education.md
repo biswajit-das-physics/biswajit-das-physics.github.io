@@ -675,15 +675,6 @@ Methods and their Applications @ Pisa University, Italy.
     </div>
   </div>
 
-  <!-- 2020 SFR -->
-  <div class="milestone-item">
-    <div class="milestone-year">Mar 2020</div>
-    <div class="milestone-title">
-      Started SFR @ TIFR, Mumbai.
-    </div>
-  </div>
-
-
   <!-- Feb 2019 Hyperfine conference -->
   <div class="milestone-item">
     <div class="milestone-year">Feb 2019</div>
@@ -692,13 +683,6 @@ Methods and their Applications @ Pisa University, Italy.
     </div>
   </div>
 
-  <!-- 2018 JRF started -->
-  <div class="milestone-item">
-    <div class="milestone-year">Aug 2018</div>
-    <div class="milestone-title">
-      Started JRF @ TIFR Mumbai.
-    </div>
-  </div>
 
       <!-- Feb 2018 FIG18 conference -->
   <div class="milestone-item">
