@@ -167,7 +167,7 @@ nav_order: 2
 
 <div class="edu-page">
 
-<h1>Experience and Education</h1>
+<h1>Employment, education, and award</h1>
 
 <!-- ================= RESEARCH EXPERIENCE ================= -->
 
@@ -203,7 +203,7 @@ nav_order: 2
         <a href="https://profiles.ucsf.edu/youngho.seo" target="_blank" rel="noopener noreferrer">
           Prof. Youngho Seo
         </a>
-        (UC San Francisco, UC Berkeley, &amp; Berkeley National Lab)
+        (UC San Francisco and UC Berkeley)
       </p>
     </div>
   </div>
@@ -239,7 +239,7 @@ nav_order: 2
         <a href="https://www.javiercaravacaphd.com/about-me" target="_blank" rel="noopener noreferrer">
           Dr. Javier Caravaca
         </a>
-        (Lawrence Berkeley National Lab &amp; UC San Francisco)
+        (Lawrence Berkeley National Lab)
       </p>
     </div>
   </div>
@@ -261,12 +261,12 @@ nav_order: 2
 
     <div class="edu-institute">
       <a href="https://main.tifr.res.in/" target="_blank" rel="noopener noreferrer">
-        Tata Institute of Fundamental Research (TIFR)
+        Tata Institute of Fundamental Research (TIFR), Mumbai
       </a>
     </div>
 
     <div class="edu-location">
-      Mumbai 400005, India
+      Mumbai, Maharashtra 400005, India
     </div>
 
     <div class="edu-details">
@@ -300,12 +300,12 @@ nav_order: 2
 
     <div class="edu-institute">
       <a href="https://main.tifr.res.in/" target="_blank" rel="noopener noreferrer">
-        Tata Institute of Fundamental Research (TIFR)
+        Tata Institute of Fundamental Research (TIFR), Mumbai
       </a>
     </div>
 
     <div class="edu-location">
-      Mumbai 400005, India
+     Mumbai, Maharashtra 400005, India
     </div>
 
     <div class="edu-details">
@@ -340,12 +340,12 @@ nav_order: 2
 
     <div class="edu-institute">
       <a href="https://main.tifr.res.in/" target="_blank" rel="noopener noreferrer">
-        Tata Institute of Fundamental Research (TIFR)
+        Tata Institute of Fundamental Research (TIFR), Mumbai
       </a>
     </div>
 
     <div class="edu-location">
-      Mumbai 400005, India
+      Mumbai, Maharashtra 400005, India
     </div>
 
     <div class="edu-details">
