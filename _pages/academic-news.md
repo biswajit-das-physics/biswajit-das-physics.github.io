@@ -128,7 +128,15 @@ nav_order: 2.5
     <div class="milestone-title">Paper accepted in Theranostics journal (I.F. = 14.9) on pair production tomography.</div>
   </div>
 
+  <div class="milestone-item">
+    <div class="milestone-year">March 2026</div>
+    <div class="milestone-title">Highlight Compton images and the paper in the radiopharmaceuticals development session at the SNMMI 2026 conference @ Los Angeles, California, USA</div>
+  </div>
 
+  <div class="milestone-item">
+    <div class="milestone-year">March 2026</div>
+    <div class="milestone-title">Power pitch presentation at 2026 Radiology Research Conference, Santa Cruz, California, USA</div>
+  </div>
 
 
 
