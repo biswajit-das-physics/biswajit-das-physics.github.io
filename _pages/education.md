@@ -428,9 +428,6 @@ nav_order: 2
 </a>
 </div>
 
-</div>
-
-
 
 <!-- MSc -->
 
