@@ -202,6 +202,50 @@ nav_order: 2
 }
 
 
+  /* Academic honors and awards */
+
+.award-item {
+  align-items: center;
+  gap: 25px;
+  padding: 22px 0;
+}
+
+.award-year {
+  flex: 0 0 115px;
+  box-sizing: border-box;
+  padding: 12px 8px;
+  border-radius: 6px;
+  background-color: #eaf1f8;
+  color: #005A9C;
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  align-self: center;
+}
+
+.award-item .edu-degree {
+  margin-bottom: 7px;
+}
+
+.award-item .edu-details {
+  line-height: 1.6;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 576px) {
+  .award-item {
+    gap: 15px;
+  }
+
+  .award-year {
+    flex: 0 0 90px;
+    font-size: 0.9rem;
+    padding: 10px 5px;
+  }
+}
+
   
 </style>
 
@@ -519,15 +563,14 @@ nav_order: 2
 
 <h2 class="edu-section-title">Academic honors and awards</h2>
 
+
 <!-- 2026 IEEE Trainee Grants -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-award"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2026</div>
 
   <div class="edu-content">
-    <div class="edu-date">2026</div>
 
     <div class="edu-degree">
       IEEE Trainee Grants
@@ -536,18 +579,19 @@ nav_order: 2
     <div class="edu-details">
       IEEE NSS MIC RTSD Conference 2026, Granada, Spain.
     </div>
+
   </div>
+
 </div>
+
 
 <!-- 2025 Jordanov Award -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-trophy"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2025</div>
 
   <div class="edu-content">
-    <div class="edu-date">2025</div>
 
     <div class="edu-degree">
       Valentin T. Jordanov Radiation Instrumentation Award
@@ -556,18 +600,19 @@ nav_order: 2
     <div class="edu-details">
       IEEE NSS MIC RTSD Conference 2025, Yokohama, Japan.
     </div>
+
   </div>
+
 </div>
+
 
 <!-- 2025 IEEE Trainee Grants -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-award"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2025</div>
 
   <div class="edu-content">
-    <div class="edu-date">2025</div>
 
     <div class="edu-degree">
       IEEE Trainee Grants
@@ -576,18 +621,19 @@ nav_order: 2
     <div class="edu-details">
       IEEE NSS MIC RTSD Conference 2025, Yokohama, Japan.
     </div>
+
   </div>
+
 </div>
+
 
 <!-- 2024 IEEE Trainee Grants -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-award"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2024</div>
 
   <div class="edu-content">
-    <div class="edu-date">2024</div>
 
     <div class="edu-degree">
       IEEE Trainee Grants
@@ -596,19 +642,19 @@ nav_order: 2
     <div class="edu-details">
       IEEE NSS MIC RTSD Conference 2024, Tampa, Florida, USA.
     </div>
+
   </div>
+
 </div>
 
 
 <!-- 2023 Infosys Leading Edge Award -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-award"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2023</div>
 
   <div class="edu-content">
-    <div class="edu-date">2023</div>
 
     <div class="edu-degree">
       Infosys-TIFR Leading Edge Travel Grant
@@ -617,18 +663,19 @@ nav_order: 2
     <div class="edu-details">
       Awarded for international scientific travel.
     </div>
+
   </div>
+
 </div>
+
 
 <!-- 2021 Best Student Research Paper Award -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-trophy"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2021</div>
 
   <div class="edu-content">
-    <div class="edu-date">2021</div>
 
     <div class="edu-degree">
       Best Student Research Paper Award (1st Position)
@@ -637,38 +684,41 @@ nav_order: 2
     <div class="edu-details">
       ANIMMA Conference 2021, Prague, Czech Republic.
     </div>
+
   </div>
+
 </div>
+
 
 <!-- 2017 IAPT Award -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-medal"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2017</div>
 
   <div class="edu-content">
-    <div class="edu-date">2017</div>
 
     <div class="edu-degree">
       IAPT Award
     </div>
 
     <div class="edu-details">
-      Ranked among the top 1% of graduate students in Physics at the national level in India.
+      Ranked among the top 1% of graduate students in
+      Physics at the national level in India.
     </div>
+
   </div>
+
 </div>
+
 
 <!-- Merit-cum-Means Scholarship -->
 
-<div class="edu-item">
-  <div class="edu-icon">
-    <i class="fas fa-graduation-cap"></i>
-  </div>
+<div class="edu-item award-item">
+
+  <div class="award-year">2012 – 2017</div>
 
   <div class="edu-content">
-    <div class="edu-date">2012 – 2017</div>
 
     <div class="edu-degree">
       Merit-cum-Means Scholarship
@@ -678,7 +728,6 @@ nav_order: 2
       By the Government of West Bengal, India.
     </div>
 
-
-    
   </div>
+
 </div>
