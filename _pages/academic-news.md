@@ -92,7 +92,7 @@ nav_order: 2.5
 
 <div class="academic-news-page">
 
-<h1 class="academic-news-title">Academic News</h1>
+<h1 class="academic-news-title">Academic News (from 2017-now)</h1>
 
 <div class="milestone-timeline">
 
