@@ -138,6 +138,36 @@ nav_order: 5.5
 </h2>
 
 
+
+<!-- ================= 2026 ================= -->
+
+<div class="conf-year-group">
+
+  <div class="conf-year">2024</div>
+
+  <ul class="conf-events">
+
+    <li>
+      Oral presentation on Pair Production Tomography at the
+      <strong>IEEE NSS MIC RTSD 2026 Conference</strong>,
+      Granada, Spain.
+    </li>
+
+        <li>
+      Oral presentation on Clinical Compton imaging at the
+      <strong>IEEE NSS MIC RTSD 2026 Conference</strong>,
+      Granada, Spain.
+    </li>
+    
+
+    <li>
+      Power pitch presentation at the
+      <strong>11th Annual Radiology Research Conference</strong>,
+      San Francisco, California, USA.
+    </li>
+
+
+
 <!-- ================= 2025 ================= -->
 
 <div class="conf-year-group">
@@ -165,7 +195,7 @@ nav_order: 5.5
     </li>
 
     <li>
-      Poster presentation at the
+      Power pitch presentation at the
       <strong>10th Annual Radiology Research Conference</strong>,
       Santa Cruz, California, USA.
     </li>
@@ -177,7 +207,7 @@ nav_order: 5.5
     </li>
 
     <li>
-      Poster presentation at the
+      Power pitch presentation at the
       <strong>9th Annual PICT Symposium</strong>,
       UCSF, California, USA.
     </li>
@@ -227,12 +257,6 @@ nav_order: 5.5
     </li>
 
     <li>
-      Poster presentation at the
-      <strong>COBRA Meeting</strong>,
-      UC Davis, California, USA.
-    </li>
-
-    <li>
       Attended the
       <strong>9th Annual Radiology &amp; Biomedical Imaging Research Conference</strong>,
       Santa Cruz, California, USA.
@@ -258,7 +282,7 @@ nav_order: 5.5
     </li>
 
     <li>
-      Two poster presentations at the
+      Two abstract presentations at the
       <strong>Advancements in Nuclear Instrumentation Measurement Methods and their Applications (ANIMMA) Conference</strong>,
       Real Collegio, Lucca, Italy.
     </li>
@@ -359,7 +383,7 @@ nav_order: 5.5
   <ul class="conf-events">
 
     <li>
-      Attended scientific talks at the
+      Attended
       <strong>Frontiers in Gamma Ray Spectroscopy (FIG18) Conference</strong>,
       TIFR, Mumbai, India.
     </li>
