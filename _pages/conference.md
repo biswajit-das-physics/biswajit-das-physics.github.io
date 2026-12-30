@@ -143,7 +143,7 @@ nav_order: 5.5
 
 <div class="conf-year-group">
 
-  <div class="conf-year">2024</div>
+  <div class="conf-year">2026</div>
 
   <ul class="conf-events">
 
@@ -158,7 +158,6 @@ nav_order: 5.5
       <strong>IEEE NSS MIC RTSD 2026 Conference</strong>,
       Granada, Spain.
     </li>
-    
 
     <li>
       Power pitch presentation at the
@@ -166,7 +165,9 @@ nav_order: 5.5
       San Francisco, California, USA.
     </li>
 
+  </ul>
 
+</div>
 
 <!-- ================= 2025 ================= -->
 
