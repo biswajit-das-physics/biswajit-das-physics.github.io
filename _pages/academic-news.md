@@ -96,6 +96,23 @@ nav_order: 2.5
 
 <div class="milestone-timeline">
 
+
+
+
+
+
+
+
+  <div class="milestone-item">
+    <div class="milestone-year">Dec 2026</div>
+    <div class="milestone-title">Paper accepted in the Journal of Nuclear Medicine (JNM) on "225Ac in vivo imaging" (I.F. = 9.6) .</div>
+  </div>
+
+  <div class="milestone-item">
+    <div class="milestone-year">Dec 2026</div>
+    <div class="milestone-title">Paper accepted in Physical Review Letters (PRL) journal on "Observation of competitive double-gamma decay" (I.F. = 9.4) .</div>
+  </div>
+
   <div class="milestone-item">
     <div class="milestone-year">Nov 2026</div>
     <div class="milestone-title">Two oral presentations at the IEEE NSS MIC 2026 conference, @ Granada, Spain</div>
@@ -110,6 +127,11 @@ nav_order: 2.5
     <div class="milestone-year">Oct 2026</div>
     <div class="milestone-title">Paper accepted in Theranostics journal (I.F. = 14.9) on pair production tomography.</div>
   </div>
+
+
+
+
+
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
