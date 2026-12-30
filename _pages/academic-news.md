@@ -135,17 +135,17 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
-    <div class="milestone-title">Valentin T. Jordanov Radiation Instrumentation Award, @ Tokyo, Japan</div>
+    <div class="milestone-title">Valentin T. Jordanov Radiation Instrumentation Award @ Tokyo, Japan</div>
   </div>
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
-    <div class="milestone-title">Oral presentations at the IEEE NSS MIC 2025 conference (joint session), @ Tokyo, Japan</div>
+    <div class="milestone-title">Oral presentations at the IEEE NSS MIC 2025 conference (joint session) @ Tokyo, Japan</div>
   </div>
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
-    <div class="milestone-title">IEEE NSS MIC Trainee Grant, @ Tokyo, Japan</div>
+    <div class="milestone-title">IEEE NSS MIC Trainee Grant @ Tokyo, Japan</div>
   </div>
 
   <div class="milestone-item">
@@ -155,12 +155,12 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2024</div>
-    <div class="milestone-title">Oral presentations at the IEEE NSS MIC 2024 conference, @ Tampa, USA</div>
+    <div class="milestone-title">Oral presentations at the IEEE NSS MIC 2024 conference @ Tampa, USA</div>
   </div>
 
   <div class="milestone-item">
     <div class="milestone-year">Oct, 2024</div>
-    <div class="milestone-title">IEEE NSS MIC Trainee Grant, @ Tampa, USA</div>
+    <div class="milestone-title">IEEE NSS MIC Trainee Grant @ Tampa, USA</div>
   </div>
 
   <div class="milestone-item">
@@ -210,7 +210,7 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">June 2023</div>
-    <div class="milestone-title">ANIMMA 2023 conference, presented two abstracts, @ Lucca, Italy.</div>
+    <div class="milestone-title">ANIMMA 2023 conference, presented two abstracts @ Lucca, Italy.</div>
   </div>
 
   <div class="milestone-item">
@@ -260,7 +260,7 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">June 2021</div>
-    <div class="milestone-title">Best Student Paper Award (1st Position), @ Prague, Czech Republic.</div>
+    <div class="milestone-title">Best Student Paper Award (1st Position) @ Prague, Czech Republic.</div>
   </div>
 
   <div class="milestone-item">
@@ -295,7 +295,7 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">May-Jul 2017</div>
-    <div class="milestone-title">Selected for the Int-PhD program at TIFR Mumbai, IMSC Chennai, IISER Pune, TIFR Hyderabad, IIT Kanpur, IISER Kolkata, etc. (finally taken admission @ TIFR Mumbai).</div>
+    <div class="milestone-title">Selected for the Int-PhD program at TIFR Mumbai, IMSC Chennai, IISER Pune, TIFR Hyderabad, IIT Kanpur, IISER Kolkata, etc. (finally took admission @ TIFR Mumbai).</div>
   </div>
 
   <div class="milestone-item">
