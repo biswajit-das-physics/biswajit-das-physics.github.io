@@ -152,14 +152,34 @@ nav_order: 2.5
   </div>
 
   <div class="milestone-item">
+    <div class="milestone-year">Oct 2025</div>
+    <div class="milestone-title">Started organizing the joint journal club between biomedical imaging groups of the University of California, San Francisco, Lawrence Berkeley National Laboratory, UC Santa Cruz, and UC Davis
+California, USA.</div>
+  </div>
+
+  <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
     <div class="milestone-title">IEEE NSS MIC Trainee Grant @ Tokyo, Japan</div>
+  </div>
+
+  <div class="milestone-item">
+    <div class="milestone-year">June 2025</div>
+    <div class="milestone-title">Oral presentation at SORMA West 2025 conference @ UC Berkeley, California, USA.</div>
   </div>
 
   <div class="milestone-item">
     <div class="milestone-year">May 2025</div>
     <div class="milestone-title">Joined as a postdoc affiliate @ Berkeley Lab, Berkeley, USA</div>
   </div>
+
+  <div class="milestone-item">
+    <div class="milestone-year">Mar 2025</div>
+    <div class="milestone-title">Power pitch presentation at the 10th Annual Radiology Research Conference, Santa Cruz, California, USA.</div>
+  </div>
+
+
+
+
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2024</div>
