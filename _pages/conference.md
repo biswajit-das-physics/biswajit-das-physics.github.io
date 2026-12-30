@@ -512,7 +512,7 @@ nav_order: 5.5
   <ul class="conf-events">
 
     <li>
-      <strong>ECT* TALENT School on Machine Learning Applied to Nuclear Physics Experiments</strong>.
+      <strong>ECT* TALENT School on Machine Learning Applied to Nuclear Physics Experiments, Trento, Italy.</strong>.
     </li>
 
   </ul>
