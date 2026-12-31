@@ -110,7 +110,7 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">Dec 2026</div>
-    <div class="milestone-title">Paper accepted in Physical Review Letters (PRL) journal on "Observation of competitive double-gamma decay" .</div>
+    <div class="milestone-title">Paper accepted in Phys. Rev. Lett. (PRL) journal on "Observation of competitive double-gamma decay" .</div>
   </div>
 
   <div class="milestone-item">
@@ -130,7 +130,7 @@ nav_order: 2.5
 
   <div class="milestone-item">
     <div class="milestone-year">March 2026</div>
-    <div class="milestone-title">Highlight Compton images and the paper in the radiopharmaceuticals development session at the SNMMI 2026 conference @ Los Angeles, California, USA</div>
+    <div class="milestone-title">Highlighted our Compton imaging paper in radiopharmaceuticals development session at the SNMMI 2026 conference @ Los Angeles, California, USA</div>
   </div>
 
   <div class="milestone-item">
@@ -140,6 +140,11 @@ nav_order: 2.5
 
 
 
+
+  <div class="milestone-item">
+    <div class="milestone-year">Dec 2025</div>
+    <div class="milestone-title"> Nuclear science highlight at Berkeley Lab: Ac-225 in vivo imaging work (recent lab milestones at Berkeley Lab) </div>
+  </div>
 
   <div class="milestone-item">
     <div class="milestone-year">Nov 2025</div>
@@ -338,7 +343,7 @@ California, USA.</div>
 
   <div class="milestone-item">
     <div class="milestone-year">Apr 2017</div>
-    <div class="milestone-title">Qualified JEST (for Int-PhD program); AIR: 10</div>
+    <div class="milestone-title">Qualified JEST (for Int-PhD); AIR: 10</div>
   </div>
 
   <div class="milestone-item">
