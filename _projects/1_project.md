@@ -75,7 +75,7 @@ related_publications: false
   margin: 0;
 }
 
-/* Right-side image */
+/* Right-side images */
 
 .research-overview .research-figure {
   width: 100%;
@@ -88,9 +88,20 @@ related_publications: false
   width: 100%;
   height: auto;
   border-radius: 5px;
+  display: block;
 }
 
-/* Figure caption */
+/* Individual figure blocks */
+
+.research-image-block {
+  margin-bottom: 25px;
+}
+
+.research-image-block:last-child {
+  margin-bottom: 0;
+}
+
+/* Figure captions */
 
 .research-caption {
   font-size: 0.85rem;
@@ -128,6 +139,8 @@ related_publications: false
 
 <div class="research-overview">
 
+  <!-- Left-side research description -->
+
   <div>
 
     <p>
@@ -151,17 +164,40 @@ related_publications: false
   </div>
 
 
-  <!-- Right-side research figure -->
+  <!-- ================= RIGHT-SIDE RESEARCH FIGURES ================= -->
 
   <div class="research-figure">
 
-    <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
-         alt="Pair production tomography">
 
-    <div class="research-caption">
-      Principle of pair production tomography for imaging
-      high-energy gamma-emitting theranostic radionuclides.
+    <!-- Figure 1: PPT principle -->
+
+    <div class="research-image-block">
+
+      <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
+           alt="Pair production tomography principle">
+
+      <div class="research-caption">
+        Principle of pair production tomography for imaging
+        high-energy gamma-emitting theranostic radionuclides.
+      </div>
+
     </div>
+
+
+    <!-- Figure 2: PPT experimental results -->
+
+    <div class="research-image-block">
+
+      <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
+           alt="Pair production tomography imaging results">
+
+      <div class="research-caption">
+        Experimental imaging results obtained using
+        pair production tomography.
+      </div>
+
+    </div>
+
 
   </div>
 
