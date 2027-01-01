@@ -146,9 +146,8 @@ related_publications: false
 
 ## Research focus
 
-- Development of pair production tomography.
-- Imaging of MeV-scale gamma-emitting radionuclides.
-- Imaging of <sup>212</sup>Pb decay daughters.
+- Demonstration of pair production tomography.
+- Imaging of MeV-scale gamma-emitting radionuclides (<sup>212</sup>Pb daughter) using PET.
 - Experimental validation using clinical and preclinical PET systems.
 - Monte Carlo simulation and image reconstruction.
 - Applications in targeted alpha therapy and cancer theranostics.
