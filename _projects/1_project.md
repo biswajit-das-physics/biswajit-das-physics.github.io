@@ -92,6 +92,6 @@ to targeted alpha therapy (TAT).
 
 [Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides](https://www.thno.org/v17p0716.htm).
 
-*Theranostics*. [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
+*Theranostics 17(2), 716–733 (2027)*. [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
 
 </div>
