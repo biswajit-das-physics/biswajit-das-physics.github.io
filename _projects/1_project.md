@@ -35,7 +35,7 @@ related_publications: false
 
 .research-figure img {
   width: 100%;
-  max-width: 900px;
+  max-width: 1100px;
   height: auto;
   border-radius: 5px;
 }
