@@ -184,20 +184,6 @@ related_publications: false
     </div>
 
 
-    <!-- Figure 2: PPT experimental results -->
-
-    <div class="research-image-block">
-
-      <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
-           alt="Pair production tomography imaging results">
-
-      <div class="research-caption">
-        Experimental imaging results obtained using
-        pair production tomography.
-      </div>
-
-    </div>
-
 
   </div>
 
@@ -214,6 +200,19 @@ related_publications: false
 - Monte Carlo simulation and image reconstruction.
 - Applications in targeted alpha therapy and cancer theranostics.
 
+    <!-- Figure 2: PPT experimental results -->
+
+    <div class="research-image-block">
+
+      <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
+           alt="Pair production tomography imaging results">
+
+      <div class="research-caption">
+        Experimental imaging results obtained using
+        pair production tomography.
+      </div>
+
+    </div>
 
 <!-- ================= RELATED PUBLICATIONS ================= -->
 
