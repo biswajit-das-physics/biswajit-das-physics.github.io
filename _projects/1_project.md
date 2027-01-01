@@ -81,17 +81,8 @@ to targeted alpha therapy (TAT).
 - Monte Carlo simulation and image reconstruction.
 - Applications in targeted alpha therapy and cancer theranostics.
 
-## Research institutions
-
-- [University of California, San Francisco (UCSF)](https://www.ucsf.edu/)
-- [Lawrence Berkeley National Laboratory (LBNL)](https://www.lbl.gov/)
 
 ## Related publications
-
-**Biswajit Das**, Robin Peter, Javier Caravaca, and Youngho Seo.
-
-[Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides](https://www.thno.org/v17p0716.htm).
-
-*Theranostics 17(2), 716–733 (2027)*. [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
+**Biswajit Das**, Robin Peter, Javier Caravaca, and Youngho Seo, *Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides*, Theranostics 17(2), 716–733 (2027). [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
 
 </div>
