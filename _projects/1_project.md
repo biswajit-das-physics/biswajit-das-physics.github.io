@@ -2,7 +2,7 @@
 layout: page
 title: Pair Production Tomography (PPT)
 description: An emerging imaging modality for MeV-scale gamma-emitting theranostic radionuclides.
-img: assets/img/PPT_project.png
+img: assets/img/Cover_Img_NEW_1.png
 importance: 1
 category: work
 related_publications: false
