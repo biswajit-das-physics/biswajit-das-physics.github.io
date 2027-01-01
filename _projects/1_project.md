@@ -64,7 +64,7 @@ particular emphasis on imaging theranostic radionuclides relevant
 to targeted alpha therapy (TAT).
 
 <div class="research-figure">
-  <img src="{{ '/assets/img/Cover_Img_NEW_1.pdf' | relative_url }}"
+  <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
        alt="Pair production tomography">
   <div class="research-caption">
     Pair production tomography for imaging high-energy
