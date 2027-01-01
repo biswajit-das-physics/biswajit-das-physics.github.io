@@ -46,30 +46,102 @@ related_publications: false
   text-align: center;
   margin-top: 10px;
 }
+
+/* Research overview layout */
+
+.research-overview {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
+  align-items: start;
+  gap: 30px;
+  margin-top: 20px;
+  margin-bottom: 25px;
+}
+
+.research-overview p {
+  text-align: justify;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.research-overview .research-figure {
+  width: 100%;
+  max-width: 420px;
+  margin: 0;
+  justify-self: end;
+}
+
+.research-overview .research-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.research-caption {
+  font-size: 0.85rem;
+  color: #808080;
+  text-align: center;
+  line-height: 1.5;
+  margin-top: 10px;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 768px) {
+  .research-overview {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .research-overview .research-figure {
+    max-width: 420px;
+    justify-self: center;
+  }
+}
+
+
+
+  
 </style>
 
 <div class="research-content" markdown="1">
 
-## Research overview
+<h2>Research overview</h2>
 
-Pair production tomography (PPT) is an emerging imaging concept 
-that enables tomographic imaging of high-energy gamma-emitting 
-radionuclides by exploiting the electron–positron pair production 
-process and subsequent detection of coincident 511 keV 
-annihilation photons.
+<div class="research-overview">
 
-Our research focuses on developing and experimentally validating 
-PPT as a novel imaging modality for nuclear medicine, with 
-particular emphasis on imaging theranostic radionuclides relevant 
-to targeted alpha therapy (TAT).
-
-<div class="research-figure">
-  <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
-       alt="Pair production tomography">
-  <div class="research-caption">
-    Pair production tomography for imaging high-energy
-    gamma-emitting theranostic radionuclides.
+  <div>
+    <p>
+      Pair production tomography (PPT) is an emerging imaging
+      modality that enables tomographic imaging of high-energy
+      gamma-emitting radionuclides by exploiting the electron–positron
+      pair production process and the subsequent detection of
+      coincident 511 keV annihilation photons. Our research focuses
+      on the development and experimental validation of PPT as a
+      novel imaging technology for nuclear medicine, with particular
+      emphasis on imaging MeV-scale gamma-emitting theranostic
+      radionuclides relevant to targeted alpha therapy (TAT).
+      This research involves experimental investigations using
+      clinical and preclinical PET systems, Monte Carlo simulations,
+      image reconstruction, and imaging of
+      <sup>212</sup>Pb decay daughters, with the broader objective
+      of advancing molecular imaging technologies for cancer
+      theranostics and radiopharmaceutical therapy.
+    </p>
   </div>
+
+  <div class="research-figure">
+
+    <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
+         alt="Pair production tomography">
+
+    <div class="research-caption">
+      Principle of pair production tomography for imaging
+      high-energy gamma-emitting theranostic radionuclides.
+    </div>
+
+  </div>
+
 </div>
 
 ## Research focus
