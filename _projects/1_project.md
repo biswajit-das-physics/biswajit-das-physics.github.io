@@ -9,10 +9,15 @@ related_publications: false
 ---
 
 <style>
+
+/* Research content */
+
 .research-content {
   text-align: justify;
   line-height: 1.75;
 }
+
+/* Section headings */
 
 .research-content h2 {
   color: #005A9C;
@@ -24,9 +29,20 @@ related_publications: false
   margin-bottom: 18px;
 }
 
+/* Headings without horizontal lines */
+
+.research-content h2.no-divider {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Hyperlink color */
+
 .research-content a {
   color: #005A9C !important;
 }
+
+/* Research figures */
 
 .research-figure {
   text-align: center;
@@ -40,13 +56,6 @@ related_publications: false
   border-radius: 5px;
 }
 
-.research-caption {
-  font-size: 0.9rem;
-  color: #808080;
-  text-align: center;
-  margin-top: 10px;
-}
-
 /* Research overview layout */
 
 .research-overview {
@@ -58,11 +67,15 @@ related_publications: false
   margin-bottom: 25px;
 }
 
+/* Research paragraph */
+
 .research-overview p {
   text-align: justify;
   line-height: 1.8;
   margin: 0;
 }
+
+/* Right-side image */
 
 .research-overview .research-figure {
   width: 100%;
@@ -77,6 +90,8 @@ related_publications: false
   border-radius: 5px;
 }
 
+/* Figure caption */
+
 .research-caption {
   font-size: 0.85rem;
   color: #808080;
@@ -88,6 +103,7 @@ related_publications: false
 /* Mobile responsive layout */
 
 @media (max-width: 768px) {
+
   .research-overview {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -97,20 +113,23 @@ related_publications: false
     max-width: 420px;
     justify-self: center;
   }
+
 }
 
-
-
-  
 </style>
+
 
 <div class="research-content" markdown="1">
 
-<h2>Research overview</h2>
+
+<!-- ================= RESEARCH OVERVIEW ================= -->
+
+<h2 class="no-divider">Research overview</h2>
 
 <div class="research-overview">
 
   <div>
+
     <p>
       Pair production tomography (PPT) is an emerging imaging
       modality that enables tomographic imaging of high-energy
@@ -128,7 +147,11 @@ related_publications: false
       of advancing molecular imaging technologies for cancer
       theranostics and radiopharmaceutical therapy.
     </p>
+
   </div>
+
+
+  <!-- Right-side research figure -->
 
   <div class="research-figure">
 
@@ -144,7 +167,10 @@ related_publications: false
 
 </div>
 
-## Research focus
+
+<!-- ================= RESEARCH FOCUS ================= -->
+
+<h2 class="no-divider">Research focus</h2>
 
 - Demonstration of pair production tomography.
 - Imaging of MeV-scale gamma-emitting radionuclides (<sup>212</sup>Pb daughter) using PET.
@@ -153,7 +179,10 @@ related_publications: false
 - Applications in targeted alpha therapy and cancer theranostics.
 
 
-## Related publications
+<!-- ================= RELATED PUBLICATIONS ================= -->
+
+<h2>Related publications</h2>
+
 **Biswajit Das**, Robin Peter, Javier Caravaca, and Youngho Seo, *Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides*, Theranostics 17(2), 716–733 (2027). [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
 
 </div>
