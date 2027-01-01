@@ -5,10 +5,15 @@
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://biswajit-das-physics.github.io/projects/1_project/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
   </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> <span class="font-weight-bold">Biswajit</span> Das </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/education/">Education </a> </li> <li class="nav-item "> <a class="nav-link" href="/academic-news/">Academic news </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/conference/">Conference/School </a> </li> <li class="nav-item "> <a class="nav-link" href="/contact/">Contact </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Pair Production Tomography (PPT)</h1> <p class="post-description">An emerging imaging modality for MeV-scale gamma-emitting theranostic radionuclides.</p> </header> <article> <style>
+
+/* Research content */
+
 .research-content {
   text-align: justify;
   line-height: 1.75;
 }
+
+/* Section headings */
 
 .research-content h2 {
   color: #005A9C;
@@ -20,9 +25,20 @@
   margin-bottom: 18px;
 }
 
+/* Headings without horizontal lines */
+
+.research-content h2.no-divider {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Hyperlink color */
+
 .research-content a {
   color: #005A9C !important;
 }
+
+/* Research figures */
 
 .research-figure {
   text-align: center;
@@ -36,13 +52,6 @@
   border-radius: 5px;
 }
 
-.research-caption {
-  font-size: 0.9rem;
-  color: #808080;
-  text-align: center;
-  margin-top: 10px;
-}
-
 /* Research overview layout */
 
 .research-overview {
@@ -54,11 +63,15 @@
   margin-bottom: 25px;
 }
 
+/* Research paragraph */
+
 .research-overview p {
   text-align: justify;
   line-height: 1.8;
   margin: 0;
 }
+
+/* Right-side image */
 
 .research-overview .research-figure {
   width: 100%;
@@ -73,6 +86,8 @@
   border-radius: 5px;
 }
 
+/* Figure caption */
+
 .research-caption {
   font-size: 0.85rem;
   color: #808080;
@@ -84,6 +99,7 @@
 /* Mobile responsive layout */
 
 @media (max-width: 768px) {
+
   .research-overview {
     grid-template-columns: 1fr;
     gap: 20px;
@@ -93,12 +109,10 @@
     max-width: 420px;
     justify-self: center;
   }
+
 }
 
-
-
-  
-</style> <div class="research-content"> <h2>Research overview</h2> <div class="research-overview"> <div> <p> Pair production tomography (PPT) is an emerging imaging modality that enables tomographic imaging of high-energy gamma-emitting radionuclides by exploiting the electron–positron pair production process and the subsequent detection of coincident 511 keV annihilation photons. Our research focuses on the development and experimental validation of PPT as a novel imaging technology for nuclear medicine, with particular emphasis on imaging MeV-scale gamma-emitting theranostic radionuclides relevant to targeted alpha therapy (TAT). This research involves experimental investigations using clinical and preclinical PET systems, Monte Carlo simulations, image reconstruction, and imaging of <sup>212</sup>Pb decay daughters, with the broader objective of advancing molecular imaging technologies for cancer theranostics and radiopharmaceutical therapy. </p> </div> <div class="research-figure"> <img src="/assets/img/Cover_Img_NEW_1.png" alt="Pair production tomography"> <div class="research-caption"> Principle of pair production tomography for imaging high-energy gamma-emitting theranostic radionuclides. </div> </div> </div> <h2 id="research-focus">Research focus</h2> <ul> <li>Demonstration of pair production tomography.</li> <li>Imaging of MeV-scale gamma-emitting radionuclides (<sup>212</sup>Pb daughter) using PET.</li> <li>Experimental validation using clinical and preclinical PET systems.</li> <li>Monte Carlo simulation and image reconstruction.</li> <li>Applications in targeted alpha therapy and cancer theranostics.</li> </ul> <h2 id="related-publications">Related publications</h2> <p><strong>Biswajit Das</strong>, Robin Peter, Javier Caravaca, and Youngho Seo, <em>Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides</em>, Theranostics 17(2), 716–733 (2027). <a href="https://doi.org/10.7150/thno.139082" rel="external nofollow noopener" target="_blank">DOI: 10.7150/thno.139082</a>.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2027 Biswajit Das. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
+</style> <div class="research-content"> <h2 class="no-divider">Research overview</h2> <div class="research-overview"> <div> <p> Pair production tomography (PPT) is an emerging imaging modality that enables tomographic imaging of high-energy gamma-emitting radionuclides by exploiting the electron–positron pair production process and the subsequent detection of coincident 511 keV annihilation photons. Our research focuses on the development and experimental validation of PPT as a novel imaging technology for nuclear medicine, with particular emphasis on imaging MeV-scale gamma-emitting theranostic radionuclides relevant to targeted alpha therapy (TAT). This research involves experimental investigations using clinical and preclinical PET systems, Monte Carlo simulations, image reconstruction, and imaging of <sup>212</sup>Pb decay daughters, with the broader objective of advancing molecular imaging technologies for cancer theranostics and radiopharmaceutical therapy. </p> </div> <div class="research-figure"> <img src="/assets/img/Cover_Img_NEW_1.png" alt="Pair production tomography"> <div class="research-caption"> Principle of pair production tomography for imaging high-energy gamma-emitting theranostic radionuclides. </div> </div> </div> <h2 class="no-divider">Research focus</h2> <ul> <li>Demonstration of pair production tomography.</li> <li>Imaging of MeV-scale gamma-emitting radionuclides (<sup>212</sup>Pb daughter) using PET.</li> <li>Experimental validation using clinical and preclinical PET systems.</li> <li>Monte Carlo simulation and image reconstruction.</li> <li>Applications in targeted alpha therapy and cancer theranostics.</li> </ul> <h2>Related publications</h2> <p><strong>Biswajit Das</strong>, Robin Peter, Javier Caravaca, and Youngho Seo, <em>Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides</em>, Theranostics 17(2), 716–733 (2027). <a href="https://doi.org/10.7150/thno.139082" rel="external nofollow noopener" target="_blank">DOI: 10.7150/thno.139082</a>.</p> </div> </article> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2027 Biswajit Das. Powered by <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank" rel="external nofollow noopener">GitHub Pages</a>. Photos from <a href="https://unsplash.com" target="_blank" rel="external nofollow noopener">Unsplash</a>. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
