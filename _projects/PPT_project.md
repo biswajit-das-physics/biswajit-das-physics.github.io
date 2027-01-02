@@ -75,7 +75,7 @@ related_publications: false
   margin: 0;
 }
 
-/* Right-side images */
+/* First image: right-side image */
 
 .research-overview .research-figure {
   width: 100%;
@@ -101,6 +101,22 @@ related_publications: false
   margin-bottom: 0;
 }
 
+/* Second image: PPT experimental results */
+
+.research-result {
+  text-align: center;
+  margin: 25px auto;
+}
+
+.research-result img {
+  width: 65%;
+  max-width: 650px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 5px;
+}
+
 /* Figure captions */
 
 .research-caption {
@@ -123,6 +139,11 @@ related_publications: false
   .research-overview .research-figure {
     max-width: 420px;
     justify-self: center;
+  }
+
+  .research-result img {
+    width: 100%;
+    max-width: 650px;
   }
 
 }
@@ -164,12 +185,9 @@ related_publications: false
   </div>
 
 
-  <!-- ================= RIGHT-SIDE RESEARCH FIGURES ================= -->
+  <!-- Figure 1: PPT principle -->
 
   <div class="research-figure">
-
-
-    <!-- Figure 1: PPT principle -->
 
     <div class="research-image-block">
 
@@ -182,8 +200,6 @@ related_publications: false
       </div>
 
     </div>
-
-
 
   </div>
 
@@ -200,23 +216,25 @@ related_publications: false
 - Monte Carlo simulation and image reconstruction.
 - Applications in targeted alpha therapy and cancer theranostics.
 
-    <!-- Figure 2: PPT experimental results -->
 
-    <div class="research-image-block">
+<!-- ================= FIGURE 2: PPT RESULTS ================= -->
 
-      <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
-           alt="Pair production tomography imaging results">
+<div class="research-result">
 
-      <div class="research-caption">
-        Experimental imaging results obtained using
-        pair production tomography.
-      </div>
+  <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
+       alt="Pair production tomography imaging results">
 
-    </div>
+  <div class="research-caption">
+    Experimental imaging results obtained using
+    pair production tomography.
+  </div>
+
+</div>
+
 
 <!-- ================= RELATED PUBLICATIONS ================= -->
 
-<h2>Related publications</h2>
+<h2>Reference</h2>
 
 **Biswajit Das**, Robin Peter, Javier Caravaca, and Youngho Seo, *Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides*, Theranostics 17(2), 716–733 (2027). [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
 
