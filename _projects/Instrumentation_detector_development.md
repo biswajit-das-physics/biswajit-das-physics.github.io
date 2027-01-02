@@ -2,7 +2,7 @@
 layout: page
 title: Instrumentation and Detector Development
 description: Development of radiation detectors, position-sensitive detectors, and active collimator for INGA.
-img: assets/img/instrumentation_collimator_design.png
+img: assets/img/instrumentation_gagg_design.png
 importance: 2
 category: work
 related_publications: false
