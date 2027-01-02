@@ -42,23 +42,9 @@ related_publications: false
   color: #005A9C !important;
 }
 
-/* Research figures */
+/* Common two-column research layout */
 
-.research-figure {
-  text-align: center;
-  margin: 30px auto;
-}
-
-.research-figure img {
-  width: 100%;
-  max-width: 1100px;
-  height: auto;
-  border-radius: 5px;
-}
-
-/* Research overview layout */
-
-.research-overview {
+.research-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 38%);
   align-items: start;
@@ -69,52 +55,40 @@ related_publications: false
 
 /* Research paragraph */
 
-.research-overview p {
+.research-row p {
   text-align: justify;
   line-height: 1.8;
   margin: 0;
 }
 
-/* First image: right-side image */
+/* Research focus bullet points */
 
-.research-overview .research-figure {
+.research-row ul {
+  margin: 0;
+  padding-left: 25px;
+  line-height: 1.8;
+}
+
+.research-row li {
+  margin-bottom: 5px;
+}
+
+/* Right-side research figures */
+
+.research-figure {
   width: 100%;
   max-width: 420px;
   margin: 0;
+  text-align: center;
   justify-self: end;
 }
 
-.research-overview .research-figure img {
+.research-figure img {
   width: 100%;
   height: auto;
   border-radius: 5px;
   display: block;
-}
-
-/* Individual figure blocks */
-
-.research-image-block {
-  margin-bottom: 25px;
-}
-
-.research-image-block:last-child {
-  margin-bottom: 0;
-}
-
-/* Second image: PPT experimental results */
-
-.research-result {
-  text-align: center;
-  margin: 25px auto;
-}
-
-.research-result img {
-  width: 65%;
-  max-width: 650px;
-  height: auto;
-  display: block;
   margin: 0 auto;
-  border-radius: 5px;
 }
 
 /* Figure captions */
@@ -131,19 +105,14 @@ related_publications: false
 
 @media (max-width: 768px) {
 
-  .research-overview {
+  .research-row {
     grid-template-columns: 1fr;
     gap: 20px;
   }
 
-  .research-overview .research-figure {
+  .research-figure {
     max-width: 420px;
     justify-self: center;
-  }
-
-  .research-result img {
-    width: 100%;
-    max-width: 650px;
   }
 
 }
@@ -158,7 +127,7 @@ related_publications: false
 
 <h2 class="no-divider">Research overview</h2>
 
-<div class="research-overview">
+<div class="research-row">
 
   <!-- Left-side research description -->
 
@@ -189,16 +158,12 @@ related_publications: false
 
   <div class="research-figure">
 
-    <div class="research-image-block">
+    <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
+         alt="Pair production tomography principle">
 
-      <img src="{{ '/assets/img/Cover_Img_NEW_1.png' | relative_url }}"
-           alt="Pair production tomography principle">
-
-      <div class="research-caption">
-        Principle of pair production tomography for imaging
-        high-energy gamma-emitting theranostic radionuclides.
-      </div>
-
+    <div class="research-caption">
+      Principle of pair production tomography for imaging
+      high-energy gamma-emitting theranostic radionuclides.
     </div>
 
   </div>
@@ -210,32 +175,63 @@ related_publications: false
 
 <h2 class="no-divider">Research focus</h2>
 
-- Demonstration of pair production tomography.
-- Imaging of MeV-scale gamma-emitting radionuclides (<sup>212</sup>Pb daughter) using PET.
-- Experimental validation using clinical and preclinical PET systems.
-- Monte Carlo simulation and image reconstruction.
-- Applications in targeted alpha therapy and cancer theranostics.
+<div class="research-row">
+
+  <!-- Left-side research focus -->
+
+  <div>
+
+    <ul>
+
+      <li>
+        Demonstration of pair production tomography.
+      </li>
+
+      <li>
+        Imaging of MeV-scale gamma-emitting radionuclides
+        (<sup>212</sup>Pb daughter) using PET.
+      </li>
+
+      <li>
+        Experimental validation using clinical and
+        preclinical PET systems.
+      </li>
+
+      <li>
+        Monte Carlo simulation and image reconstruction.
+      </li>
+
+      <li>
+        Applications in targeted alpha therapy and
+        cancer theranostics.
+      </li>
+
+    </ul>
+
+  </div>
 
 
-<!-- ================= FIGURE 2: PPT RESULTS ================= -->
+  <!-- Figure 2: PPT experimental results -->
 
-<div class="research-result">
+  <div class="research-figure">
 
-  <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
-       alt="Pair production tomography imaging results">
+    <img src="{{ '/assets/img/PPT_results.png' | relative_url }}"
+         alt="Pair production tomography imaging results">
 
-  <div class="research-caption">
-    Experimental imaging results obtained using
-    pair production tomography.
+    <div class="research-caption">
+      Experimental imaging results obtained using
+      pair production tomography (PPT).
+    </div>
+
   </div>
 
 </div>
 
 
-<!-- ================= RELATED PUBLICATIONS ================= -->
+<!-- ================= REFERENCE ================= -->
 
 <h2>Reference</h2>
 
-**Biswajit Das**, Robin Peter, Javier Caravaca, and Youngho Seo, *Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides*, Theranostics 17(2), 716–733 (2027). [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
+**Biswajit Das**, Robin Peter, Javier Caravaca, and Youngho Seo, *Pair production tomography enables imaging of MeV-scale gamma-emitting theranostic radionuclides*, Theranostics **17**(2), 716–733 (2027). [DOI: 10.7150/thno.139082](https://doi.org/10.7150/thno.139082).
 
 </div>
