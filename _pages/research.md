@@ -4,7 +4,7 @@ title: Research
 permalink: /research/
 description: (Will be added soon)
 nav: true
-nav_order: 3
+nav_order: 2.6
 display_categories: [work, fun]
 horizontal: false
 ---
