@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /research/
-description: A growing collection of your cool projects. (will be add soon)
+description: (Will be added soon)
 nav: true
 nav_order: 3
 display_categories: [work, fun]
